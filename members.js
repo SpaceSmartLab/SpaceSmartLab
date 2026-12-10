@@ -65,7 +65,7 @@ window.MEMBERS=[
   "hist": "",
   "photo": "members/kim_r.jpg",
   "cv": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/rangkim/",
   "works": [
    [
     "cd",
