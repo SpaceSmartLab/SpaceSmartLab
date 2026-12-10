@@ -1,4 +1,4 @@
-/* 교수 정보 (CV 2026.12 기준). 사진: 이미지 파일을 같은 폴더에 올리고 photo에 파일명 입력 (예: "moon.jpg") */
+/* 교수 정보 (CV 2026.12 기준). photo: 이미지 파일명(예: "moon.jpg"), cv: CV PDF 파일명, linkedin: 프로필 주소. 비워 두면 표시되지 않음. books의 세 번째 값은 링크 */
 window.PROF={
  "photo": "",
  "contact": "031-8005-3733 · hmoon@dankook.ac.kr",
@@ -182,7 +182,8 @@ window.PROF={
   ],
   [
    "2020",
-   "Moon, H.J., et al. The effects of data collection method and monitoring of workers' behavior on the generation of demolition waste. In: Advances in Construction and Demolition Waste Recycling: Management, Processing and Environmental Assessment. Woodhead Publishing (book chapter)"
+   "Moon, H.J., et al. The effects of data collection method and monitoring of workers' behavior on the generation of demolition waste. In: Advances in Construction and Demolition Waste Recycling: Management, Processing and Environmental Assessment. Woodhead Publishing (book chapter)",
+   "https://shop.elsevier.com/books/advances-in-construction-and-demolition-waste-recycling/pacheco-torgal/978-0-12-819055-5"
   ],
   [
    "2017",
@@ -202,7 +203,10 @@ window.PROF={
   ],
   [
    "2009",
-   "Moon, H.J. Assessing Mold Risks in Buildings under Uncertainty. VDM Verlag"
+   "Moon, H.J. Assessing Mold Risks in Buildings under Uncertainty. VDM Verlag",
+   "https://buecher.de/artikel/buch/assessing-mold-risks-in-buildings-under-uncertainty/26386166"
   ]
- ]
+ ],
+ "cv": "Moon_CV_202612.pdf",
+ "linkedin": ""
 };

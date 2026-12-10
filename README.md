@@ -22,3 +22,9 @@ Cloudflare Pages, Netlify도 같은 방식(폴더 업로드)으로 가능합니�
 - 뉴스: news.js 맨 위에 한 줄 추가, NEWS_UPDATED 수정
 - 신규 논문: pubs-journal.js 등에 A("j","2027.03","제목","저자","학술지"); 한 줄 추가
 - 사진: 이미지 파일을 같은 폴더에 올리고 prof.js / projects.js에 파일명 입력
+
+
+## 사진·CV·LinkedIn 추가
+- 교수: prof.js의 photo("moon.jpg"), linkedin("https://...") 입력. CV는 Moon_CV_202612.pdf (새 파일로 바꾸면 prof.js의 cv 값도 변경)
+- 구성원: members.js 각 항목의 photo, cv, linkedin 입력 (비우면 표시 안 됨). 사진 파일은 index.html과 같은 위치에 업로드
+- 책 링크: prof.js books 항목 세 번째 값에 주소 추가

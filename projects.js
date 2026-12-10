@@ -20,7 +20,8 @@ window.PROJECTS=[
   "agency": "한국에너지기술평가원",
   "role": "주관",
   "pi": "문현준",
-  "host": "단국대학교산학협력단"
+  "host": "단국대학교산학협력단",
+  "link": "https://ibeems.kr/"
  },
  {
   "ti": "AIoT기반의 맞춤형 취약계층 고독사예방 시스템 개발 및 실증",
@@ -29,7 +30,8 @@ window.PROJECTS=[
   "agency": "한국산업기술기획평가원",
   "role": "주관",
   "pi": "문현준",
-  "host": "단국대학교산학협력단"
+  "host": "단국대학교산학협력단",
+  "link": "https://aalcare.spaceedge.art/"
  },
  {
   "ti": "다중 분산발전 기반의 옥상온실형 스마트 그린빌딩 융복합 시스템 개발 및 실증",
