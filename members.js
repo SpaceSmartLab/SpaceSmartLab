@@ -1,6 +1,7 @@
 /* 구성원 정보. 값이 비어 있으면 화면에 표시되지 않습니다.
-   photo: 사진 파일명 (예: "kim.jpg", 같은 폴더에 업로드) / cv: CV 파일명 또는 주소 / linkedin: 프로필 주소
+   photo: 사진 파일명 (members 폴더에 업로드, 예: "members/kim.jpg", 3:4 비율 권장) / cv: CV 파일명 또는 주소 / linkedin: 프로필 주소
    role: 과정·직위 / hist: 간단한 이력 / alias: 논문 저자명과 연결하는 이름들
+   works: 값이 있으면 논문 자동 연결 대신 이 목록을 실적으로 표시 ["유형","YYYY.MM","제목","저자","학술지·학회·특허번호",""] (유형: j 국외학술지, d 국내학술지, ci 국제학회, cd 국내학회, pt 특허)
    졸업생은 아래 ALUMNI 배열에 같은 형식으로 추가 */
 window.MEMBERS=[
  {
@@ -14,37 +15,37 @@ window.MEMBERS=[
   "role": "박사과정",
   "hist": "",
   "topic": "",
-  "photo": "",
+  "photo": "members/kim_js.jpg",
   "cv": "",
-  "linkedin": ""
+  "linkedin": "https://www.linkedin.com/in/jun-sub-kim-666892274/"
  },
  {
   "n": "이준오",
-  "en": "",
+  "en": "Jun-Oh Lee",
   "alias": [
    "이준오"
   ],
   "role": "석사과정",
   "hist": "",
-  "photo": "",
+  "photo": "members/lee.jpg",
   "cv": "",
   "linkedin": ""
  },
  {
   "n": "조수현",
-  "en": "",
+  "en": "Su-Hyun Jo",
   "alias": [
    "조수현"
   ],
   "role": "석사과정",
   "hist": "",
-  "photo": "",
+  "photo": "members/cho.jpg",
   "cv": "",
   "linkedin": ""
  },
  {
   "n": "신대웅",
-  "en": "",
+  "en": "Dae-Woong Shin",
   "alias": [
    "신대웅"
   ],
@@ -56,11 +57,143 @@ window.MEMBERS=[
  },
  {
   "n": "김랑",
-  "en": "",
+  "en": "Rang Kim",
   "alias": [
    "김랑"
   ],
   "role": "박사과정(파트)",
+  "hist": "",
+  "photo": "members/kim_r.jpg",
+  "cv": "",
+  "linkedin": "",
+  "works": [
+   [
+    "cd",
+    "2017.11",
+    "대학교 기숙사 전력사용량 절감을 위한 남녀 성별에 따른 사용 특성 비교",
+    "이예린, 김랑, 문현준",
+    "2017 친환경설비학회 추계학술발표대회",
+    ""
+   ],
+   [
+    "cd",
+    "2018.11",
+    "대학교 기숙사의 성별에 따른 전력에너지 사용량 차이와 원인분석",
+    "이예린, 김랑, 문현준",
+    "2018 친환경설비학회 추계학술발표대회",
+    ""
+   ],
+   [
+    "cd",
+    "2019.10",
+    "기계학습을 이용한 실제 평균 온열감(AMV) 분류",
+    "김랑, 윤영란, 문현준",
+    "2019 대한건축학회 추계학술발표대회",
+    ""
+   ],
+   [
+    "cd",
+    "2020.04",
+    "가변형 차양의 형태 선정을 위한 TOPSIS 접근방법",
+    "김랑, 김선호, 문현준",
+    "2020 대한건축학회 춘계학술발표대회",
+    ""
+   ],
+   [
+    "d",
+    "2020.08",
+    "다기준 의사결정기법과 기계학습을 이용한 가변형 차양의 최적 형태 도출",
+    "김랑, 김선호, 이예린, 문현준",
+    "한국생활환경학회지",
+    ""
+   ],
+   [
+    "cd",
+    "2020.12",
+    "중간기 가변형 차양의 최적 형태 도출을 위한 재실자 선호도 적용 기법",
+    "김랑, 문현준",
+    "2020 한국생활환경학회 추계 온라인 학술발표대회",
+    ""
+   ],
+   [
+    "ci",
+    "2021.00",
+    "Occupants' preference-centric decision-making approach for optimal shape determination of a movable shading device during the intermediate season",
+    "Rang Kim, Hyeun Jun Moon",
+    "HB2021",
+    ""
+   ],
+   [
+    "cd",
+    "2022.10",
+    "그린리모델링 우선 대상 건물의 선별을 위한 에너지 성능 분류 모델 개발",
+    "김랑, 김영록",
+    "2022 대한건축학회 추계학술발표대회",
+    ""
+   ],
+   [
+    "ci",
+    "2023.00",
+    "A data-driven framework for building energy benchmarking: Time-series decomposition, clustering and change-point regression",
+    "Rang Kim, Yun-Dam Ko, Young-Rok Kim",
+    "BS2023",
+    ""
+   ],
+   [
+    "ci",
+    "2025.00",
+    "Toward Deployable UBEM Solutions: Data and Policy-Driven Modeling Strategies in South Korea and France",
+    "Rang Kim, WooSung Jeun, Dong Hyuk Yi",
+    "BS2025",
+    ""
+   ]
+  ]
+ },
+ {
+  "n": "모하마드푸르 가잘레",
+  "en": "Ghazaleh Mohammadpour",
+  "alias": [
+   "모하마드푸르 가잘레",
+   "Mohammadpour Ghazaleh",
+   "Ghazaleh Mohammadpour"
+  ],
+  "role": "석사과정",
+  "hist": "",
+  "photo": "",
+  "cv": "",
+  "linkedin": ""
+ },
+ {
+  "n": "정서연",
+  "en": "Seo-Yeon Jeong",
+  "alias": [
+   "정서연"
+  ],
+  "role": "학부연구생",
+  "hist": "",
+  "photo": "",
+  "cv": "",
+  "linkedin": ""
+ },
+ {
+  "n": "박서진",
+  "en": "Seo-Jin Park",
+  "alias": [
+   "박서진"
+  ],
+  "role": "학부연구생",
+  "hist": "",
+  "photo": "",
+  "cv": "",
+  "linkedin": ""
+ },
+ {
+  "n": "이슬기",
+  "en": "Seul-Gi Lee",
+  "alias": [
+   "이슬기"
+  ],
+  "role": "행정연구원",
   "hist": "",
   "photo": "",
   "cv": "",
