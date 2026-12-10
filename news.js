@@ -1,0 +1,39 @@
+/* 월 1회 갱신. 항목 형식: [날짜 YYYY.MM, 매체, 제목, 링크, 요약] */
+window.NEWS_UPDATED="2026.12.10";
+window.NEWS=[
+ [
+  "2026.06",
+  "kharn.kr",
+  "한국실내환경학회 2026 춘계심포지엄 성료 — 문현준 교수 강화학습 기반 실내건강환경 제어 발표",
+  "https://www.kharn.kr/news/article.html?no=30882",
+  "5월 14~15일 대전 KW컨벤션에서 열린 심포지엄에서 문현준 교수가 강화학습 기반 실내건강환경 제어기술 및 실증을 발표했습니다."
+ ],
+ [
+  "2025.07",
+  "kharn.kr",
+  "iBEEMS 사업단, 5차연도 워크숍 개최",
+  "https://www.kharn.kr/mobile/article.html?no=28248",
+  "7월 11일 참여기관이 성과와 실증 계획을 발표했고, 문현준 단장은 aiBAC 알고리즘과 실내오염원 확산·방지 기술의 성능 비교를 발표했습니다."
+ ],
+ [
+  "2024.11",
+  "kharn.kr",
+  "문현준 단국대 교수, 건물E AI 자율제어 개발 ‘대통령표창’",
+  "https://www.kharn.kr/news/article.html?no=26451",
+  "iBEEMS 개발 공로로 한국에너지대상 대통령표창을 받았습니다. 시상일은 2024.11.18입니다."
+ ],
+ [
+  "",
+  "kharn.kr",
+  "건물자율운전 iBEEMS R&D, ‘유명무실 BEMS’ 해법 기대",
+  "https://www.kharn.kr/news/article.html?no=26821",
+  "2021년 5월~2026년 4월 60개월, 총사업비 271억 8,400만원, 단국대 주관 산·학·연 25개 기관이 참여하는 iBEEMS 연구단을 소개합니다."
+ ],
+ [
+  "",
+  "kharn.kr",
+  "[인터뷰] 최호영 4-2세부총괄(HDC랩스 매니저)",
+  "https://www.kharn.kr/news/article.html?no=26799",
+  "iBEEMS 수요기업으로 참여한 HDC랩스의 인터뷰입니다."
+ ]
+];

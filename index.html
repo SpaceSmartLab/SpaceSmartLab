@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Smart Lab · 단국대학교 건축공학과</title>
+<meta name="claude:search" content="Space Smart Lab, 단국대학교 건축공학과 문현준 교수 연구실. 건물 AI 자율운전, 재실 인지, 실내환경, 1인 가구 안전. 과제, 논문 실적, 구성원, 뉴스.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--ink:#16181A;--line:#E1E1DE;--muted:#6A6C6E;--dark:#121416;--onDark:#fff;--onDarkMuted:#A4A8AB}
+@media(prefers-color-scheme:dark){:root{--paper:#121416;--ink:#ECECE9;--line:#2C2F32;--muted:#9A9DA0;--dark:#0A0B0C}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.75 "IBM Plex Sans KR",system-ui,sans-serif}
+a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 28px}
+.mono{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+header{background:var(--dark);color:var(--onDark);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:28px;height:60px}
+.brand{display:block;color:var(--onDark);text-decoration:none}
+.brand svg{height:26px;width:auto;display:block}
+nav{display:flex;gap:26px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:14.5px;color:var(--onDarkMuted);padding:4px 0}
+nav a.on,nav a:hover{color:var(--onDark)}
+.hero{background:var(--dark);color:var(--onDark);padding:84px 0 96px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.28;font-weight:700;margin:0;max-width:16em;letter-spacing:-.01em}
+.hero p{margin:26px 0 0;color:var(--onDarkMuted);max-width:36em}
+main .w{padding-top:0}
+.view{display:none}.view.on{display:block}
+.sec{padding:72px 0 0}
+.lab{font-size:13px;color:var(--muted);margin:0 0 10px}
+h1.pg{font-size:30px;font-weight:700;margin:56px 0 8px}
+h2{font-size:26px;font-weight:700;margin:0 0 22px;line-height:1.3}
+.vision{font-size:clamp(20px,2.6vw,28px);line-height:1.6;font-weight:300;max-width:30em;margin:0}
+.vision em{font-style:italic;font-weight:600}
+.scope{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:36px 28px}
+.scope h3{font-size:17px;font-weight:700;margin:0 0 6px;padding-top:14px;border-top:2px solid var(--ink)}
+.scope p{margin:0 0 12px;font-size:14px;color:var(--muted);line-height:1.65}
+.scope ul{list-style:none;margin:0;padding:0}
+.scope li{font-size:13.5px;line-height:1.5;padding:7px 0;border-top:1px solid var(--line)}
+.scope li a{text-decoration:none}.scope li a:hover{text-decoration:underline}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-top:1px solid var(--line);text-decoration:none}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.plist a{display:flex;justify-content:space-between;gap:20px;width:100%;text-decoration:none}
+.plist a:hover b{text-decoration:underline}
+.more{display:inline-block;margin-top:16px;font-size:14px;color:var(--muted)}
+.row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:15px 0;border-top:1px solid var(--line);text-decoration:none}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .t{font-weight:600}
+.row:hover .t{text-decoration:underline}
+.row p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.car{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.ncard{flex:0 0 min(300px,80%);scroll-snap-align:start;text-decoration:none;display:flex;flex-direction:column}
+.nimg{aspect-ratio:16/10;background:#E9E8E4;display:flex;align-items:flex-end;padding:12px;font-size:12.5px;color:#6A6C6E;overflow:hidden}
+@media(prefers-color-scheme:dark){.nimg{background:#1E2022;color:#8A8D90}}
+.nimg img{width:100%;height:100%;object-fit:cover;display:block;margin:-12px;max-width:none}
+.ncat{font-size:12.5px;color:var(--muted);margin-top:12px}
+.nti{font-weight:600;line-height:1.5;margin-top:2px}
+.ncard:hover .nti{text-decoration:underline}
+.arrows{display:flex;gap:8px;margin-top:14px}
+.arrows button{width:36px;height:36px;border:1px solid var(--line);background:none;color:var(--ink);font-size:16px;cursor:pointer}
+.tools{display:flex;gap:6px 18px;flex-wrap:wrap;margin:18px 0 8px;align-items:center}
+.tools button{font:inherit;font-size:14.5px;background:none;color:var(--muted);border:0;border-bottom:2px solid transparent;padding:2px 0;cursor:pointer}
+.tools button.on{color:var(--ink);border-bottom-color:var(--ink)}
+.tools input,.tools select{font:inherit;font-size:14px;background:transparent;color:var(--ink);border:1px solid var(--line);padding:7px 10px;border-radius:0}
+.tools input{min-width:220px;flex:1}
+.yr{font-size:20px;font-weight:700;margin:40px 0 4px}
+.pub{display:grid;grid-template-columns:36px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.pub .ti{font-weight:600}
+.pub .au,.pub .ve{font-size:14px;color:var(--muted)}
+.pub .au b{color:var(--ink);font-weight:600}
+.pub a.lk{font-size:13px;color:var(--muted);margin-left:8px;white-space:nowrap}
+.pub .nt{font-size:13px;color:var(--muted)}
+.proj{padding:26px 0;border-top:1px solid var(--line)}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj h3{font-size:19px;font-weight:700;margin:2px 0 4px}
+.proj .meta{font-size:14px;color:var(--muted)}
+.proj p{margin:10px 0 0;max-width:46em}
+.proj ul{margin:10px 0 0;padding-left:20px}
+.proj li{margin:3px 0}
+.proj .pi{margin-top:14px;max-width:560px}.proj .pi img{width:100%;display:block}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:30px 36px;margin-top:16px}
+.mem h3{font-size:18px;font-weight:700;margin:0}
+.mem .meta{margin:3px 0;font-size:14px;color:var(--muted)}
+.mem button{font:inherit;font-size:14px;background:none;color:var(--ink);border:0;padding:0;cursor:pointer;text-decoration:underline}
+.mem ol{margin:10px 0 0;padding-left:20px;font-size:14px;color:var(--muted)}
+.mem ol li{margin:4px 0}.mem ol a{color:var(--ink)}
+.empty{color:var(--muted);font-size:14.5px;margin-top:8px}
+.prof{display:grid;grid-template-columns:230px 1fr;gap:40px;align-items:start;margin-top:24px}
+.photo{width:230px;aspect-ratio:3/4;background:#ECEAE4;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;overflow:hidden}
+@media(prefers-color-scheme:dark){.photo{background:#1E2022}}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+dl{display:grid;grid-template-columns:90px 1fr;gap:8px 16px;margin:16px 0}dt{color:var(--muted);font-size:14.5px}dd{margin:0}
+footer{background:var(--dark);color:var(--onDarkMuted);margin-top:110px;padding:44px 0 50px;font-size:14px;line-height:1.8}
+footer b{color:var(--onDark);font-weight:600}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:2px}.prof{grid-template-columns:1fr}.photo{width:180px}nav{gap:16px}.bar{height:auto;padding:12px 0;flex-wrap:wrap;gap:8px 20px}nav{margin-left:0}.hero{padding:56px 0 64px}}
+</style>
+</head>
+<body>
+<header><div class="w bar"><a class="brand" href="#home" aria-label="Space Smart Lab"><svg viewBox="0 0 412.7 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Space Smart Lab"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 28 L28 7 L51 28"/><path d="M11 23 V54 H45 V23"/><path d="M39 16 V8.5 H45 V21.5"/><path d="M19.40 42.60 L25.60 36.40 M30.72 36.04 L37.28 40.96"/><circle cx="17" cy="45" r="3.4"/><circle cx="28" cy="34" r="3.4"/><circle cx="40" cy="43" r="3.4"/></g><path fill="currentColor" d="M82.21 33.46Q78.95 33.46 75.94 32.59Q72.93 31.71 71.1 30.32L73.24 25.54Q74.97 26.79 77.38 27.59Q79.79 28.39 82.24 28.39Q84.14 28.39 85.28 28.02Q86.43 27.64 86.97 26.98Q87.51 26.32 87.51 25.47Q87.51 24.38 86.65 23.73Q85.78 23.08 84.38 22.67Q82.97 22.26 81.28 21.89Q79.58 21.52 77.88 20.99Q76.18 20.45 74.78 19.59Q73.37 18.73 72.51 17.31Q71.64 15.9 71.64 13.72Q71.64 11.39 72.9 9.47Q74.16 7.55 76.72 6.39Q79.27 5.24 83.16 5.24Q85.71 5.24 88.22 5.85Q90.72 6.46 92.63 7.64L90.66 12.43Q88.77 11.35 86.85 10.83Q84.92 10.31 83.1 10.31Q81.26 10.31 80.1 10.73Q78.94 11.15 78.42 11.85Q77.91 12.54 77.91 13.41Q77.91 14.49 78.77 15.14Q79.64 15.78 81.04 16.17Q82.45 16.56 84.15 16.93Q85.85 17.3 87.54 17.83Q89.23 18.35 90.64 19.2Q92.04 20.05 92.91 21.46Q93.77 22.86 93.77 25.01Q93.77 27.29 92.5 29.21Q91.23 31.14 88.67 32.3Q86.11 33.46 82.21 33.46Z M109.88 33.3Q107.25 33.3 105.25 32.13Q103.25 30.96 102.14 28.57Q101.04 26.18 101.04 22.52Q101.04 18.8 102.1 16.42Q103.15 14.04 105.15 12.88Q107.14 11.72 109.88 11.72Q112.85 11.72 115.21 13.06Q117.58 14.39 118.96 16.81Q120.34 19.23 120.34 22.52Q120.34 25.81 118.96 28.23Q117.58 30.64 115.21 31.97Q112.85 33.3 109.88 33.3ZM97.5 40.57V12.02H103.3V16.32L103.2 22.54L103.59 28.76V40.57ZM108.83 28.31Q110.35 28.31 111.55 27.62Q112.76 26.93 113.47 25.62Q114.19 24.31 114.19 22.52Q114.19 20.69 113.47 19.39Q112.76 18.09 111.55 17.4Q110.35 16.71 108.83 16.71Q107.32 16.71 106.11 17.4Q104.91 18.09 104.19 19.39Q103.48 20.69 103.48 22.52Q103.48 24.31 104.19 25.62Q104.91 26.93 106.11 27.62Q107.32 28.31 108.83 28.31Z M137.05 33V28.91L136.69 27.99V20.67Q136.69 18.71 135.5 17.64Q134.3 16.56 131.83 16.56Q130.18 16.56 128.55 17.08Q126.93 17.6 125.78 18.49L123.61 14.26Q125.34 13.02 127.75 12.37Q130.17 11.72 132.66 11.72Q137.48 11.72 140.12 13.98Q142.77 16.24 142.77 21.02V33ZM130.68 33.3Q128.23 33.3 126.47 32.47Q124.72 31.64 123.79 30.2Q122.85 28.76 122.85 26.95Q122.85 25.09 123.77 23.69Q124.68 22.28 126.67 21.48Q128.65 20.68 131.85 20.68H137.4V24.22H132.53Q130.37 24.22 129.57 24.92Q128.78 25.61 128.78 26.7Q128.78 27.84 129.68 28.53Q130.59 29.22 132.18 29.22Q133.71 29.22 134.93 28.5Q136.15 27.79 136.69 26.36L137.61 29.19Q136.96 31.19 135.2 32.24Q133.45 33.3 130.68 33.3Z M158.2 33.3Q154.82 33.3 152.17 31.92Q149.52 30.53 148.02 28.09Q146.52 25.65 146.52 22.5Q146.52 19.34 148.02 16.91Q149.52 14.49 152.17 13.1Q154.82 11.72 158.2 11.72Q161.51 11.72 163.98 13.1Q166.44 14.47 167.59 17.03L162.9 19.58Q162.05 18.1 160.82 17.4Q159.6 16.71 158.16 16.71Q156.62 16.71 155.37 17.4Q154.12 18.09 153.4 19.38Q152.68 20.67 152.68 22.5Q152.68 24.33 153.4 25.63Q154.12 26.93 155.37 27.62Q156.62 28.31 158.16 28.31Q159.6 28.31 160.82 27.63Q162.05 26.94 162.9 25.44L167.59 27.99Q166.44 30.53 163.98 31.91Q161.51 33.3 158.2 33.3Z M181.31 33.3Q177.72 33.3 175.03 31.9Q172.33 30.5 170.85 28.06Q169.37 25.61 169.37 22.5Q169.37 19.36 170.82 16.92Q172.27 14.49 174.81 13.1Q177.35 11.72 180.54 11.72Q183.63 11.72 186.1 13.03Q188.57 14.34 190.02 16.77Q191.46 19.2 191.46 22.6Q191.46 22.95 191.43 23.39Q191.4 23.84 191.36 24.22H174.31V20.67H188.14L185.79 21.73Q185.82 20.11 185.14 18.89Q184.47 17.67 183.3 16.98Q182.14 16.29 180.57 16.29Q179.01 16.29 177.82 16.98Q176.64 17.67 175.98 18.9Q175.33 20.13 175.33 21.8V22.75Q175.33 24.47 176.09 25.76Q176.85 27.06 178.24 27.75Q179.63 28.45 181.49 28.45Q183.16 28.45 184.42 27.95Q185.69 27.44 186.76 26.4L190 29.91Q188.53 31.56 186.36 32.43Q184.18 33.3 181.31 33.3Z M215.56 33.46Q212.3 33.46 209.29 32.59Q206.28 31.71 204.45 30.32L206.59 25.54Q208.32 26.79 210.73 27.59Q213.14 28.39 215.59 28.39Q217.49 28.39 218.63 28.02Q219.78 27.64 220.32 26.98Q220.86 26.32 220.86 25.47Q220.86 24.38 220 23.73Q219.13 23.08 217.73 22.67Q216.32 22.26 214.63 21.89Q212.93 21.52 211.23 20.99Q209.53 20.45 208.13 19.59Q206.72 18.73 205.86 17.31Q204.99 15.9 204.99 13.72Q204.99 11.39 206.25 9.47Q207.51 7.55 210.07 6.39Q212.62 5.24 216.51 5.24Q219.06 5.24 221.57 5.85Q224.07 6.46 225.98 7.64L224.01 12.43Q222.12 11.35 220.2 10.83Q218.27 10.31 216.45 10.31Q214.61 10.31 213.45 10.73Q212.29 11.15 211.77 11.85Q211.26 12.54 211.26 13.41Q211.26 14.49 212.12 15.14Q212.99 15.78 214.39 16.17Q215.8 16.56 217.5 16.93Q219.2 17.3 220.89 17.83Q222.58 18.35 223.99 19.2Q225.39 20.05 226.26 21.46Q227.12 22.86 227.12 25.01Q227.12 27.29 225.85 29.21Q224.58 31.14 222.02 32.3Q219.46 33.46 215.56 33.46Z M230.85 33V12.02H236.65V17.74L235.54 16.07Q236.64 13.94 238.65 12.83Q240.67 11.72 243.24 11.72Q246.11 11.72 248.28 13.17Q250.44 14.63 251.16 17.64L249.01 17.05Q250.06 14.61 252.38 13.17Q254.69 11.72 257.72 11.72Q260.21 11.72 262.14 12.71Q264.07 13.69 265.17 15.74Q266.27 17.78 266.27 21V33H260.19V21.91Q260.19 19.38 259.14 18.17Q258.09 16.97 256.21 16.97Q254.86 16.97 253.82 17.57Q252.77 18.17 252.19 19.38Q251.6 20.58 251.6 22.47V33H245.52V21.91Q245.52 19.38 244.48 18.17Q243.45 16.97 241.54 16.97Q240.2 16.97 239.15 17.57Q238.1 18.17 237.52 19.38Q236.94 20.58 236.94 22.47V33Z M284.4 33V28.91L284.04 27.99V20.67Q284.04 18.71 282.85 17.64Q281.66 16.56 279.18 16.56Q277.53 16.56 275.9 17.08Q274.28 17.6 273.13 18.49L270.96 14.26Q272.69 13.02 275.1 12.37Q277.52 11.72 280.01 11.72Q284.83 11.72 287.48 13.98Q290.12 16.24 290.12 21.02V33ZM278.03 33.3Q275.58 33.3 273.82 32.47Q272.07 31.64 271.14 30.2Q270.2 28.76 270.2 26.95Q270.2 25.09 271.12 23.69Q272.03 22.28 274.02 21.48Q276 20.68 279.2 20.68H284.75V24.22H279.88Q277.72 24.22 276.92 24.92Q276.13 25.61 276.13 26.7Q276.13 27.84 277.03 28.53Q277.94 29.22 279.53 29.22Q281.06 29.22 282.28 28.5Q283.5 27.79 284.04 26.36L284.96 29.19Q284.31 31.19 282.55 32.24Q280.8 33.3 278.03 33.3Z M295.43 33V12.02H301.22V17.96L300.42 16.25Q301.35 14.01 303.41 12.87Q305.48 11.72 308.46 11.72V17.34Q308.06 17.28 307.74 17.25Q307.42 17.23 307.09 17.23Q304.56 17.23 303.04 18.66Q301.51 20.09 301.51 23.1V33Z M320.61 33.3Q316.89 33.3 314.83 31.42Q312.78 29.54 312.78 25.79V7.36H318.86V25.69Q318.86 27.02 319.55 27.75Q320.24 28.49 321.45 28.49Q322.91 28.49 323.93 27.71L325.54 32Q324.62 32.66 323.31 32.98Q322.01 33.3 320.61 33.3ZM309.52 16.69V12.02H324.07V16.69Z M340.05 33V5.7H346.38V27.84H360.05V33Z M375.83 33V28.91L375.47 27.99V20.67Q375.47 18.71 374.28 17.64Q373.09 16.56 370.61 16.56Q368.96 16.56 367.33 17.08Q365.71 17.6 364.56 18.49L362.39 14.26Q364.12 13.02 366.53 12.37Q368.95 11.72 371.44 11.72Q376.26 11.72 378.91 13.98Q381.55 16.24 381.55 21.02V33ZM369.46 33.3Q367.01 33.3 365.25 32.47Q363.5 31.64 362.57 30.2Q361.63 28.76 361.63 26.95Q361.63 25.09 362.55 23.69Q363.46 22.28 365.45 21.48Q367.43 20.68 370.63 20.68H376.18V24.22H371.31Q369.15 24.22 368.35 24.92Q367.56 25.61 367.56 26.7Q367.56 27.84 368.46 28.53Q369.37 29.22 370.96 29.22Q372.49 29.22 373.71 28.5Q374.93 27.79 375.47 26.36L376.39 29.19Q375.74 31.19 373.98 32.24Q372.23 33.3 369.46 33.3Z M399.23 33.3Q396.5 33.3 394.5 32.14Q392.51 30.98 391.45 28.58Q390.39 26.18 390.39 22.5Q390.39 18.81 391.5 16.43Q392.6 14.06 394.6 12.89Q396.6 11.72 399.23 11.72Q402.21 11.72 404.57 13.05Q406.93 14.38 408.31 16.79Q409.69 19.21 409.69 22.5Q409.69 25.79 408.31 28.21Q406.93 30.63 404.57 31.96Q402.21 33.3 399.23 33.3ZM386.86 33V4.06H392.94V16.26L392.55 22.48L392.65 28.7V33ZM398.19 28.31Q399.7 28.31 400.91 27.62Q402.11 26.93 402.82 25.61Q403.54 24.29 403.54 22.5Q403.54 20.67 402.82 19.38Q402.11 18.09 400.91 17.4Q399.7 16.71 398.19 16.71Q396.67 16.71 395.47 17.4Q394.26 18.09 393.55 19.38Q392.83 20.67 392.83 22.5Q392.83 24.29 393.55 25.61Q394.26 26.93 395.47 27.62Q396.67 28.31 398.19 28.31Z"/><path fill="currentColor" d="M72.19 53V44.18H76.04Q77.47 44.18 78.56 44.73Q79.64 45.28 80.25 46.27Q80.86 47.26 80.86 48.59Q80.86 49.92 80.25 50.91Q79.64 51.9 78.56 52.45Q77.47 53 76.04 53ZM73.83 51.61H75.96Q76.95 51.61 77.68 51.24Q78.4 50.86 78.8 50.18Q79.21 49.5 79.21 48.59Q79.21 47.67 78.8 46.99Q78.4 46.32 77.68 45.94Q76.95 45.57 75.96 45.57H73.83Z M86.73 53V51.64L86.65 51.35V48.97Q86.65 48.28 86.23 47.89Q85.81 47.51 84.97 47.51Q84.4 47.51 83.86 47.68Q83.31 47.86 82.93 48.17L82.32 47.03Q82.86 46.62 83.61 46.4Q84.36 46.19 85.16 46.19Q86.62 46.19 87.42 46.89Q88.23 47.59 88.23 49.05V53ZM84.62 53.08Q83.86 53.08 83.29 52.83Q82.72 52.57 82.42 52.11Q82.11 51.65 82.11 51.07Q82.11 50.5 82.39 50.05Q82.66 49.6 83.28 49.34Q83.89 49.07 84.91 49.07H86.86V50.11H85.02Q84.22 50.11 83.94 50.37Q83.66 50.63 83.66 51.01Q83.66 51.44 84 51.69Q84.34 51.94 84.94 51.94Q85.53 51.94 85.99 51.68Q86.45 51.42 86.65 50.9L86.92 51.84Q86.69 52.44 86.1 52.76Q85.52 53.08 84.62 53.08Z M90.39 53V46.27H91.89V48.09L91.63 47.53Q91.97 46.88 92.65 46.54Q93.33 46.19 94.2 46.19Q95.02 46.19 95.65 46.51Q96.28 46.82 96.65 47.47Q97.01 48.13 97.01 49.15V53H95.44V49.35Q95.44 48.46 95.02 48.02Q94.6 47.57 93.84 47.57Q93.29 47.57 92.86 47.8Q92.43 48.03 92.2 48.47Q91.97 48.92 91.97 49.6V53Z M100.46 51.5 100.5 49.52 104.01 46.27H105.9L102.91 49.27L102.08 49.96ZM99.17 53V43.65H100.75V53ZM104.25 53 101.79 49.96 102.78 48.7 106.16 53Z M110.35 53.08Q109.32 53.08 108.51 52.64Q107.7 52.2 107.23 51.41Q106.76 50.63 106.76 49.63Q106.76 48.62 107.23 47.85Q107.7 47.07 108.51 46.63Q109.31 46.19 110.35 46.19Q111.39 46.19 112.2 46.63Q113.02 47.07 113.48 47.85Q113.94 48.62 113.94 49.63Q113.94 50.64 113.48 51.42Q113.02 52.2 112.2 52.64Q111.39 53.08 110.35 53.08ZM110.35 51.74Q110.93 51.74 111.38 51.49Q111.83 51.23 112.09 50.75Q112.35 50.27 112.35 49.63Q112.35 48.98 112.09 48.51Q111.83 48.04 111.38 47.79Q110.93 47.53 110.36 47.53Q109.78 47.53 109.33 47.79Q108.88 48.04 108.62 48.51Q108.35 48.98 108.35 49.63Q108.35 50.27 108.62 50.75Q108.88 51.23 109.33 51.49Q109.78 51.74 110.35 51.74Z M118.63 53.08Q117.59 53.08 116.78 52.64Q115.97 52.2 115.51 51.41Q115.04 50.63 115.04 49.63Q115.04 48.62 115.51 47.85Q115.98 47.07 116.78 46.63Q117.59 46.19 118.63 46.19Q119.67 46.19 120.48 46.63Q121.29 47.07 121.76 47.85Q122.22 48.62 122.22 49.63Q122.22 50.64 121.76 51.42Q121.3 52.2 120.48 52.64Q119.66 53.08 118.63 53.08ZM118.63 51.74Q119.21 51.74 119.66 51.49Q120.1 51.23 120.37 50.75Q120.63 50.27 120.63 49.63Q120.63 48.98 120.37 48.51Q120.1 48.04 119.66 47.79Q119.21 47.53 118.63 47.53Q118.06 47.53 117.61 47.79Q117.16 48.04 116.9 48.51Q116.63 48.98 116.63 49.63Q116.63 50.27 116.9 50.75Q117.16 51.23 117.61 51.49Q118.06 51.74 118.63 51.74Z M125.16 51.5 125.2 49.52 128.71 46.27H130.61L127.61 49.27L126.78 49.96ZM123.88 53V43.65H125.45V53ZM128.95 53 126.49 49.96 127.49 48.7 130.87 53Z M139.59 53.12Q137.78 53.12 136.76 52.11Q135.73 51.09 135.73 49.15V44.18H137.37V49.1Q137.37 50.46 137.95 51.08Q138.54 51.69 139.61 51.69Q140.68 51.69 141.26 51.08Q141.84 50.46 141.84 49.1V44.18H143.45V49.15Q143.45 51.09 142.43 52.11Q141.4 53.12 139.59 53.12Z M145.75 53V46.27H147.25V48.09L146.98 47.53Q147.33 46.88 148.01 46.54Q148.68 46.19 149.56 46.19Q150.38 46.19 151.01 46.51Q151.64 46.82 152 47.47Q152.37 48.13 152.37 49.15V53H150.8V49.35Q150.8 48.46 150.38 48.02Q149.96 47.57 149.19 47.57Q148.64 47.57 148.21 47.8Q147.79 48.03 147.56 48.47Q147.32 48.92 147.32 49.6V53Z M154.53 53V46.27H156.1V53ZM155.32 45.16Q154.88 45.16 154.59 44.89Q154.3 44.61 154.3 44.21Q154.3 43.82 154.59 43.54Q154.88 43.27 155.32 43.27Q155.76 43.27 156.04 43.53Q156.33 43.79 156.33 44.19Q156.33 44.6 156.05 44.88Q155.77 45.16 155.32 45.16Z M160.11 53 157.23 46.27H158.86L161.34 52.21H160.54L163.1 46.27H164.62L161.73 53Z M168.91 53.08Q167.79 53.08 166.95 52.64Q166.11 52.19 165.65 51.41Q165.19 50.63 165.19 49.64Q165.19 48.63 165.64 47.85Q166.09 47.08 166.88 46.63Q167.67 46.19 168.67 46.19Q169.66 46.19 170.43 46.62Q171.2 47.05 171.64 47.83Q172.08 48.62 172.08 49.68Q172.08 49.78 172.07 49.9Q172.06 50.03 172.05 50.14H166.45V49.09H171.22L170.6 49.43Q170.61 48.85 170.36 48.41Q170.11 47.96 169.68 47.71Q169.24 47.46 168.67 47.46Q168.1 47.46 167.66 47.71Q167.22 47.96 166.98 48.41Q166.73 48.86 166.73 49.46V49.71Q166.73 50.32 167.01 50.78Q167.29 51.24 167.79 51.5Q168.29 51.76 168.96 51.76Q169.52 51.76 169.97 51.58Q170.42 51.4 170.78 51.02L171.63 52Q171.17 52.53 170.48 52.8Q169.79 53.08 168.91 53.08Z M173.74 53V46.27H175.24V48.12L175.06 47.58Q175.36 46.9 176.01 46.54Q176.67 46.19 177.63 46.19V47.69Q177.52 47.68 177.44 47.67Q177.36 47.66 177.27 47.66Q176.38 47.66 175.85 48.18Q175.32 48.7 175.32 49.74V53Z M181.26 53.08Q180.42 53.08 179.64 52.87Q178.87 52.65 178.41 52.34L179.02 51.14Q179.47 51.43 180.1 51.61Q180.73 51.8 181.36 51.8Q182.11 51.8 182.44 51.6Q182.77 51.4 182.77 51.06Q182.77 50.78 182.54 50.64Q182.32 50.49 181.95 50.42Q181.58 50.34 181.14 50.28Q180.69 50.21 180.25 50.11Q179.8 50 179.43 49.79Q179.06 49.59 178.84 49.23Q178.61 48.88 178.61 48.29Q178.61 47.66 178.98 47.19Q179.34 46.71 180 46.45Q180.66 46.19 181.57 46.19Q182.25 46.19 182.95 46.35Q183.64 46.5 184.1 46.78L183.49 47.98Q183.02 47.69 182.53 47.58Q182.04 47.47 181.56 47.47Q180.85 47.47 180.5 47.68Q180.15 47.89 180.15 48.23Q180.15 48.52 180.37 48.67Q180.6 48.83 180.97 48.91Q181.34 49 181.78 49.06Q182.23 49.13 182.67 49.23Q183.11 49.34 183.48 49.54Q183.85 49.74 184.08 50.09Q184.3 50.44 184.3 51.01Q184.3 51.64 183.93 52.11Q183.57 52.57 182.89 52.83Q182.21 53.08 181.26 53.08Z M185.82 53V46.27H187.4V53ZM186.61 45.16Q186.17 45.16 185.88 44.89Q185.6 44.61 185.6 44.21Q185.6 43.82 185.88 43.54Q186.17 43.27 186.61 43.27Q187.05 43.27 187.33 43.53Q187.62 43.79 187.62 44.19Q187.62 44.6 187.34 44.88Q187.06 45.16 186.61 45.16Z M192.14 53.08Q191.03 53.08 190.43 52.51Q189.82 51.94 189.82 50.82V44.79H191.39V50.79Q191.39 51.27 191.64 51.53Q191.89 51.79 192.34 51.79Q192.86 51.79 193.21 51.52L193.66 52.64Q193.38 52.86 192.97 52.97Q192.57 53.08 192.14 53.08ZM188.72 47.53V46.27H193.2V47.53Z M195.66 55.53Q195.16 55.53 194.67 55.37Q194.19 55.21 193.86 54.91L194.48 53.76Q194.72 53.98 195.02 54.1Q195.33 54.22 195.64 54.22Q196.07 54.22 196.33 54.01Q196.6 53.8 196.83 53.28L197.21 52.41L197.35 52.22L199.88 46.27H201.41L198.25 53.54Q197.94 54.3 197.55 54.74Q197.17 55.17 196.7 55.35Q196.23 55.53 195.66 55.53ZM197.04 53.24 194.01 46.27H195.64L198.11 52.08Z M205.07 53 209.03 44.18H210.65L214.62 53H212.91L209.5 45.05H210.16L206.75 53ZM206.9 50.96 207.34 49.67H212.1L212.54 50.96Z M215.75 53V46.27H217.25V48.12L217.08 47.58Q217.37 46.9 218.02 46.54Q218.68 46.19 219.64 46.19V47.69Q219.54 47.68 219.45 47.67Q219.37 47.66 219.28 47.66Q218.39 47.66 217.86 48.18Q217.33 48.7 217.33 49.74V53Z M224.27 53.08Q223.22 53.08 222.39 52.64Q221.57 52.2 221.1 51.42Q220.63 50.64 220.63 49.64Q220.63 48.62 221.1 47.85Q221.57 47.08 222.39 46.63Q223.22 46.19 224.27 46.19Q225.26 46.19 226.01 46.59Q226.76 46.99 227.15 47.76L225.94 48.47Q225.64 47.99 225.2 47.76Q224.77 47.53 224.26 47.53Q223.68 47.53 223.22 47.79Q222.76 48.04 222.49 48.51Q222.22 48.98 222.22 49.64Q222.22 50.29 222.49 50.76Q222.76 51.23 223.22 51.49Q223.68 51.74 224.26 51.74Q224.77 51.74 225.2 51.52Q225.64 51.29 225.94 50.8L227.15 51.51Q226.76 52.27 226.01 52.68Q225.26 53.08 224.27 53.08Z M228.67 53V43.65H230.24V48.09L229.9 47.53Q230.25 46.88 230.92 46.54Q231.6 46.19 232.48 46.19Q233.29 46.19 233.92 46.51Q234.56 46.82 234.92 47.47Q235.29 48.13 235.29 49.15V53H233.71V49.35Q233.71 48.46 233.29 48.02Q232.88 47.57 232.11 47.57Q231.56 47.57 231.13 47.8Q230.71 48.03 230.47 48.47Q230.24 48.92 230.24 49.6V53Z M237.45 53V46.27H239.02V53ZM238.23 45.16Q237.79 45.16 237.51 44.89Q237.22 44.61 237.22 44.21Q237.22 43.82 237.51 43.54Q237.79 43.27 238.23 43.27Q238.67 43.27 238.96 43.53Q239.25 43.79 239.25 44.19Q239.25 44.6 238.97 44.88Q238.69 45.16 238.23 45.16Z M243.76 53.08Q242.66 53.08 242.05 52.51Q241.44 51.94 241.44 50.82V44.79H243.02V50.79Q243.02 51.27 243.26 51.53Q243.51 51.79 243.96 51.79Q244.48 51.79 244.83 51.52L245.28 52.64Q245 52.86 244.6 52.97Q244.19 53.08 243.76 53.08ZM240.34 47.53V46.27H244.82V47.53Z M249.89 53.08Q248.77 53.08 247.93 52.64Q247.09 52.19 246.63 51.41Q246.17 50.63 246.17 49.64Q246.17 48.63 246.62 47.85Q247.07 47.08 247.86 46.63Q248.65 46.19 249.65 46.19Q250.63 46.19 251.4 46.62Q252.17 47.05 252.61 47.83Q253.05 48.62 253.05 49.68Q253.05 49.78 253.05 49.9Q253.04 50.03 253.03 50.14H247.43V49.09H252.2L251.57 49.43Q251.59 48.85 251.34 48.41Q251.09 47.96 250.65 47.71Q250.22 47.46 249.65 47.46Q249.08 47.46 248.64 47.71Q248.2 47.96 247.95 48.41Q247.71 48.86 247.71 49.46V49.71Q247.71 50.32 247.99 50.78Q248.26 51.24 248.77 51.5Q249.27 51.76 249.93 51.76Q250.5 51.76 250.95 51.58Q251.4 51.4 251.75 51.02L252.6 52Q252.14 52.53 251.46 52.8Q250.77 53.08 249.89 53.08Z M257.8 53.08Q256.74 53.08 255.92 52.64Q255.09 52.2 254.62 51.42Q254.15 50.64 254.15 49.64Q254.15 48.62 254.62 47.85Q255.09 47.08 255.92 46.63Q256.74 46.19 257.8 46.19Q258.78 46.19 259.53 46.59Q260.29 46.99 260.67 47.76L259.46 48.47Q259.16 47.99 258.73 47.76Q258.29 47.53 257.78 47.53Q257.21 47.53 256.74 47.79Q256.28 48.04 256.01 48.51Q255.75 48.98 255.75 49.64Q255.75 50.29 256.01 50.76Q256.28 51.23 256.74 51.49Q257.21 51.74 257.78 51.74Q258.29 51.74 258.73 51.52Q259.16 51.29 259.46 50.8L260.67 51.51Q260.29 52.27 259.53 52.68Q258.78 53.08 257.8 53.08Z M264.71 53.08Q263.61 53.08 263 52.51Q262.39 51.94 262.39 50.82V44.79H263.97V50.79Q263.97 51.27 264.22 51.53Q264.46 51.79 264.91 51.79Q265.43 51.79 265.78 51.52L266.23 52.64Q265.95 52.86 265.55 52.97Q265.14 53.08 264.71 53.08ZM261.29 47.53V46.27H265.77V47.53Z M270.53 53.08Q269.67 53.08 269.01 52.76Q268.36 52.45 267.99 51.78Q267.62 51.12 267.62 50.11V46.27H269.2V49.9Q269.2 50.81 269.61 51.25Q270.03 51.7 270.78 51.7Q271.33 51.7 271.74 51.47Q272.16 51.25 272.39 50.8Q272.62 50.34 272.62 49.68V46.27H274.19V53H272.69V51.18L272.96 51.74Q272.62 52.39 271.96 52.74Q271.31 53.08 270.53 53.08Z M276.41 53V46.27H277.91V48.12L277.74 47.58Q278.03 46.9 278.68 46.54Q279.34 46.19 280.3 46.19V47.69Q280.2 47.68 280.11 47.67Q280.03 47.66 279.94 47.66Q279.05 47.66 278.52 48.18Q277.99 48.7 277.99 49.74V53Z M285.99 53V51.64L285.91 51.35V48.97Q285.91 48.28 285.49 47.89Q285.07 47.51 284.23 47.51Q283.66 47.51 283.12 47.68Q282.57 47.86 282.19 48.17L281.58 47.03Q282.12 46.62 282.87 46.4Q283.62 46.19 284.42 46.19Q285.88 46.19 286.68 46.89Q287.48 47.59 287.48 49.05V53ZM283.88 53.08Q283.12 53.08 282.55 52.83Q281.98 52.57 281.68 52.11Q281.37 51.65 281.37 51.07Q281.37 50.5 281.64 50.05Q281.92 49.6 282.54 49.34Q283.15 49.07 284.17 49.07H286.12V50.11H284.28Q283.48 50.11 283.2 50.37Q282.92 50.63 282.92 51.01Q282.92 51.44 283.26 51.69Q283.6 51.94 284.2 51.94Q284.79 51.94 285.25 51.68Q285.71 51.42 285.91 50.9L286.18 51.84Q285.95 52.44 285.36 52.76Q284.78 53.08 283.88 53.08Z M289.65 53V43.65H291.23V53Z M297.22 53V44.18H303.66V45.56H298.85V51.62H303.83V53ZM298.73 49.19V47.85H303.12V49.19Z M305.66 53V46.27H307.16V48.09L306.9 47.53Q307.25 46.88 307.92 46.54Q308.6 46.19 309.47 46.19Q310.29 46.19 310.92 46.51Q311.55 46.82 311.92 47.47Q312.29 48.13 312.29 49.15V53H310.71V49.35Q310.71 48.46 310.29 48.02Q309.87 47.57 309.11 47.57Q308.56 47.57 308.13 47.8Q307.7 48.03 307.47 48.47Q307.24 48.92 307.24 49.6V53Z M317.49 55.53Q316.55 55.53 315.67 55.28Q314.79 55.04 314.21 54.57L314.91 53.39Q315.36 53.76 316.03 53.98Q316.71 54.2 317.4 54.2Q318.52 54.2 319.03 53.69Q319.55 53.18 319.55 52.16V50.95L319.67 49.44L319.62 47.91V46.27H321.12V51.98Q321.12 53.81 320.19 54.67Q319.25 55.53 317.49 55.53ZM317.29 52.7Q316.32 52.7 315.55 52.29Q314.78 51.88 314.33 51.15Q313.88 50.41 313.88 49.44Q313.88 48.46 314.33 47.73Q314.78 47 315.55 46.59Q316.32 46.19 317.29 46.19Q318.14 46.19 318.83 46.53Q319.51 46.87 319.92 47.59Q320.33 48.32 320.33 49.44Q320.33 50.56 319.92 51.28Q319.51 52 318.83 52.35Q318.14 52.7 317.29 52.7ZM317.52 51.36Q318.13 51.36 318.59 51.12Q319.05 50.87 319.31 50.44Q319.57 50.01 319.57 49.44Q319.57 48.87 319.31 48.44Q319.05 48 318.59 47.77Q318.13 47.53 317.52 47.53Q316.93 47.53 316.46 47.77Q315.99 48 315.73 48.44Q315.47 48.87 315.47 49.44Q315.47 50.01 315.73 50.44Q315.99 50.87 316.46 51.12Q316.93 51.36 317.52 51.36Z M323.34 53V46.27H324.91V53ZM324.13 45.16Q323.68 45.16 323.4 44.89Q323.11 44.61 323.11 44.21Q323.11 43.82 323.4 43.54Q323.68 43.27 324.13 43.27Q324.57 43.27 324.85 43.53Q325.14 43.79 325.14 44.19Q325.14 44.6 324.86 44.88Q324.58 45.16 324.13 45.16Z M327.13 53V46.27H328.63V48.09L328.36 47.53Q328.71 46.88 329.39 46.54Q330.06 46.19 330.94 46.19Q331.76 46.19 332.39 46.51Q333.02 46.82 333.39 47.47Q333.75 48.13 333.75 49.15V53H332.18V49.35Q332.18 48.46 331.76 48.02Q331.34 47.57 330.58 47.57Q330.02 47.57 329.6 47.8Q329.17 48.03 328.94 48.47Q328.7 48.92 328.7 49.6V53Z M339.07 53.08Q337.95 53.08 337.11 52.64Q336.27 52.19 335.81 51.41Q335.35 50.63 335.35 49.64Q335.35 48.63 335.8 47.85Q336.25 47.08 337.04 46.63Q337.83 46.19 338.83 46.19Q339.81 46.19 340.58 46.62Q341.35 47.05 341.79 47.83Q342.23 48.62 342.23 49.68Q342.23 49.78 342.23 49.9Q342.22 50.03 342.21 50.14H336.61V49.09H341.38L340.75 49.43Q340.76 48.85 340.52 48.41Q340.27 47.96 339.83 47.71Q339.4 47.46 338.83 47.46Q338.26 47.46 337.82 47.71Q337.38 47.96 337.13 48.41Q336.89 48.86 336.89 49.46V49.71Q336.89 50.32 337.17 50.78Q337.44 51.24 337.95 51.5Q338.45 51.76 339.11 51.76Q339.68 51.76 340.13 51.58Q340.58 51.4 340.93 51.02L341.78 52Q341.32 52.53 340.64 52.8Q339.95 53.08 339.07 53.08Z M347.06 53.08Q345.94 53.08 345.1 52.64Q344.26 52.19 343.8 51.41Q343.33 50.63 343.33 49.64Q343.33 48.63 343.78 47.85Q344.23 47.08 345.02 46.63Q345.81 46.19 346.81 46.19Q347.8 46.19 348.57 46.62Q349.34 47.05 349.78 47.83Q350.22 48.62 350.22 49.68Q350.22 49.78 350.21 49.9Q350.21 50.03 350.19 50.14H344.59V49.09H349.36L348.74 49.43Q348.75 48.85 348.5 48.41Q348.25 47.96 347.82 47.71Q347.39 47.46 346.82 47.46Q346.24 47.46 345.8 47.71Q345.36 47.96 345.12 48.41Q344.88 48.86 344.88 49.46V49.71Q344.88 50.32 345.15 50.78Q345.43 51.24 345.93 51.5Q346.44 51.76 347.1 51.76Q347.67 51.76 348.12 51.58Q348.57 51.4 348.92 51.02L349.77 52Q349.31 52.53 348.62 52.8Q347.93 53.08 347.06 53.08Z M351.88 53V46.27H353.39V48.12L353.21 47.58Q353.5 46.9 354.16 46.54Q354.81 46.19 355.77 46.19V47.69Q355.67 47.68 355.58 47.67Q355.5 47.66 355.41 47.66Q354.52 47.66 353.99 48.18Q353.46 48.7 353.46 49.74V53Z M357.33 53V46.27H358.9V53ZM358.11 45.16Q357.67 45.16 357.39 44.89Q357.1 44.61 357.1 44.21Q357.1 43.82 357.39 43.54Q357.67 43.27 358.11 43.27Q358.55 43.27 358.84 43.53Q359.13 43.79 359.13 44.19Q359.13 44.6 358.85 44.88Q358.57 45.16 358.11 45.16Z M361.12 53V46.27H362.62V48.09L362.35 47.53Q362.7 46.88 363.38 46.54Q364.05 46.19 364.93 46.19Q365.75 46.19 366.38 46.51Q367.01 46.82 367.37 47.47Q367.74 48.13 367.74 49.15V53H366.17V49.35Q366.17 48.46 365.75 48.02Q365.33 47.57 364.56 47.57Q364.01 47.57 363.58 47.8Q363.16 48.03 362.93 48.47Q362.69 48.92 362.69 49.6V53Z M372.94 55.53Q372.01 55.53 371.12 55.28Q370.24 55.04 369.66 54.57L370.37 53.39Q370.82 53.76 371.49 53.98Q372.16 54.2 372.86 54.2Q373.97 54.2 374.49 53.69Q375 53.18 375 52.16V50.95L375.13 49.44L375.07 47.91V46.27H376.58V51.98Q376.58 53.81 375.64 54.67Q374.71 55.53 372.94 55.53ZM372.75 52.7Q371.78 52.7 371.01 52.29Q370.24 51.88 369.79 51.15Q369.34 50.41 369.34 49.44Q369.34 48.46 369.79 47.73Q370.24 47 371.01 46.59Q371.78 46.19 372.75 46.19Q373.6 46.19 374.28 46.53Q374.97 46.87 375.37 47.59Q375.78 48.32 375.78 49.44Q375.78 50.56 375.37 51.28Q374.97 52 374.28 52.35Q373.6 52.7 372.75 52.7ZM372.98 51.36Q373.58 51.36 374.04 51.12Q374.51 50.87 374.77 50.44Q375.03 50.01 375.03 49.44Q375.03 48.87 374.77 48.44Q374.51 48 374.04 47.77Q373.58 47.53 372.98 47.53Q372.39 47.53 371.92 47.77Q371.45 48 371.19 48.44Q370.93 48.87 370.93 49.44Q370.93 50.01 371.19 50.44Q371.45 50.87 371.92 51.12Q372.39 51.36 372.98 51.36Z"/></svg></a><nav id="nav"></nav></div></header>
+<main>
+<section class="view" id="v-home">
+ <div class="hero"><div class="w">
+  <h1>건물이 스스로 운전하고, 그 안의 사람은 쾌적하고 안전하게.</h1>
+  <p>Space Smart Lab은 단국대학교 건축공학과 문현준 교수 연구실입니다. AI 자율운전, 재실 인지, 실내환경, 1인 가구 안전을 연구합니다.</p>
+ </div></div>
+ <div class="w">
+  <div class="sec"><p class="lab">About us</p><p class="vision">건물 에너지를 줄이는 일과 <em>사람이 머무는 공간의 질</em>을 지키는 일을 따로 두지 않고, AI가 함께 판단하도록 만듭니다. 실험실에서 만든 알고리즘을 <em>실제 건물에서 실증</em>하는 데까지 이어갑니다.</p></div>
+  <div class="sec"><h2>연구분야</h2><div class="scope" id="scope"></div></div>
+  <div class="sec"><h2>과제</h2><ul class="plist" id="home-proj"></ul><a class="more" href="#projects">전체 보기 →</a></div>
+  <div class="sec"><h2>뉴스</h2><div class="car"><div class="track" id="track"></div><div class="arrows"><button id="prev" aria-label="이전">‹</button><button id="next" aria-label="다음">›</button></div></div><a class="more" href="#news">전체 보기 →</a></div>
+ </div>
+</section>
+
+<section class="view" id="v-projects"><div class="w">
+ <h1 class="pg">과제</h1>
+ <p class="mono" style="margin:0">연구과제와 실증 결과를 정리합니다.</p>
+ <div class="tools" id="projtabs"></div>
+ <div id="projlist"></div>
+</div></section>
+
+<section class="view" id="v-professor"><div class="w">
+ <h1 class="pg">교수 소개</h1>
+ <div class="prof">
+  <div class="photo" id="photo">사진 추가 예정</div>
+  <div>
+   <h2 style="margin:0">문현준 <span style="font-weight:400;font-size:18px;color:var(--muted)">Hyeun Jun (Honjun) Moon</span></h2>
+   <p style="margin:6px 0 0" id="p-cred" class="mono"></p>
+   <p style="margin:12px 0 0" id="p-title"></p>
+   <dl>
+    <dt>보직</dt><dd>Director, Energy &amp; Environmental AI Research Center<br>iBEEMS 연구단장 (2021.05–2026.04)</dd>
+    <dt>연락처</dt><dd id="p-contact"></dd>
+    <dt>연구분야</dt><dd id="p-areas"></dd>
+   </dl>
+   <p class="mono" id="pstats" style="margin:0"></p>
+  </div>
+ </div>
+ <div class="sec"><h2>학력·자격</h2><div id="p-edu"></div></div>
+ <div class="sec"><h2>경력</h2><div id="p-exp"></div></div>
+ <div class="sec"><h2>초청 기조강연</h2><div id="p-key"></div></div>
+ <div class="sec"><h2>수상</h2><div id="p-awards"></div></div>
+ <div class="sec"><h2>저서</h2><div id="p-books"></div><a class="more" href="#publications">학술지·학회·특허 등 전체 실적 →</a></div>
+</div></section>
+
+<section class="view" id="v-members"><div class="w">
+ <h1 class="pg">구성원</h1>
+ <div class="people" id="members"></div>
+ <div class="sec"><h2>졸업생</h2><div id="alumni"></div></div>
+</div></section>
+
+<section class="view" id="v-publications"><div class="w">
+ <h1 class="pg">연구 실적</h1>
+ <p class="mono" style="margin:0" id="pcount"></p>
+ <div class="tools" id="ptype"></div>
+ <div class="tools"><select id="ptopic"></select><input id="pq" placeholder="제목·저자·학술지 검색" aria-label="검색"></div>
+ <div id="plist"></div>
+</div></section>
+
+<section class="view" id="v-news"><div class="w">
+ <h1 class="pg">뉴스</h1>
+ <p class="mono" style="margin:0" id="nmeta"></p>
+ <div id="nlist" style="margin-top:12px"></div>
+</div></section>
+</main>
+<footer><div class="w"><b>Space Smart Lab</b><br>단국대학교 건축공학과 · Dept. of Architectural Engineering, Dankook University<br><span id="foot-contact">연락처 준비 중</span></div></footer>
+
+<script src="pubs-journal.js"></script>
+<script src="pubs-conf.js"></script>
+<script src="pubs-other.js"></script>
+<script src="news.js"></script>
+<script src="members.js"></script>
+<script src="projects.js"></script>
+<script src="prof.js"></script>
+<script>
+(function(){
+var TYPES={j:"국외 학술지",d:"국내 학술지",ci:"국제학회",cd:"국내학회",pt:"특허",sw:"SW·상표",aw:"수상"};
+var TOPICS={care:"1인 가구 안전",occ:"재실·행동 인지",ctrl:"AI 자율운전",iaq:"실내환경·쾌적",etc:"에너지·기타"};
+var FIELDS=[
+ ["ctrl","AI Autonomous Control","강화학습으로 냉난방과 환기 설비를 제어해 에너지 사용, 열쾌적, 실내공기질을 함께 최적화합니다. 사무실, 기숙사, 대형 판매시설에서 실증합니다."],
+ ["occ","Occupancy & Behavior Sensing","CO₂, 차압, 환경 센서, 영상, 비전-언어 모델로 재실 인원과 재실자 행동을 추정합니다."],
+ ["iaq","Indoor Environment & Comfort","환기 제어로 CO₂와 PM2.5를 관리하고, 수면 쾌적성을 포함한 실내 환경 인식을 다룹니다."],
+ ["care","Non-intrusive Care","비접촉 센서로 1인 가구의 재실과 수면 패턴, 이상 행태, 낙상을 감지해 고독사를 예방합니다."],
+ ["etc","Energy Analytics & Retrofit","건물 에너지 사용 분석, 비침습 부하 모니터링, 그린리모델링 대안 도출, 옥상온실 공기 교환 제어를 다룹니다."]];
+function topicOf(t){
+ if(/solitary|lonely|fall detection|bathroom|고독사|낙상|1인 가구|독거|single-person|안부|일상생활 이상/i.test(t))return"care";
+ if(/occupan|재실|activity|활동|behavio|행동|thermal image|열화상|CNN|yolo|vision/i.test(t))return"occ";
+ if(/reinforcement|강화학습|Q-learning|자율운전|autonomous|control|제어|MPC|PID|HVAC|공조/i.test(t))return"ctrl";
+ if(/indoor|IAQ|comfort|쾌적|공기|CO2|ventilation|환기|sleep|수면|noise|mould|mold|곰팡이|VOC|humid|습/i.test(t))return"iaq";
+ return"etc";}
+var P=(window.PUBS||[]).map(function(r,i){
+ var ym=r[1].split(".");var o={t:r[0],y:+ym[0],m:+ym[1],ti:r[2],au:r[3],ve:r[4],no:r[5],i:i};
+ o.k=topicOf(o.ti);
+ var doi=(window.DOI||{})[o.ti];
+ if(doi)o.u="https://doi.org/"+doi,o.ul="DOI";
+ else if(o.t==="pt"){var n=(o.ve.match(/(10-\d{4}-\d+|10-\d{7}|PCT\/KR\d+\/\d+)/)||[])[1];o.u="https://www.google.com/search?q="+encodeURIComponent((n||o.ti)+" 특허");o.ul="검색"}
+ else if(o.t==="j"||o.t==="d"||o.t==="ci"||o.t==="cd"){o.u="https://scholar.google.com/scholar?q="+encodeURIComponent(o.ti);o.ul="Scholar"}
+ return o;});
+function sortP(a,b){return b.y-a.y||b.m-a.m||a.i-b.i}
+P.sort(sortP);
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function hl(a){return esc(a).replace(/(Hyeun[ -]Jun Moon|문현준)/g,"<b>$1</b>")}
+function ds(p){return p.y+(p.m?"."+(p.m<10?"0":"")+p.m:"")}
+function $(id){return document.getElementById(id)}
+function cnt(t){return P.filter(function(p){return t.indexOf(p.t)>=0}).length}
+
+/* nav */
+var VIEWS=[["home","Home"],["professor","Professor"],["members","Members"],["projects","Projects"],["publications","Publications"],["news","News"]];
+$("nav").innerHTML=VIEWS.map(function(v){return'<a href="#'+v[0]+'" data-v="'+v[0]+'">'+v[1]+'</a>'}).join("");
+function route(){var h=(location.hash||"#home").slice(1);if(!VIEWS.some(function(v){return v[0]===h}))h="home";
+ VIEWS.forEach(function(v){$("v-"+v[0]).classList.toggle("on",v[0]===h)});
+ Array.prototype.forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.dataset.v===h)});
+ window.scrollTo(0,0);}
+window.addEventListener("hashchange",route);
+
+/* home */
+var SHORT={ctrl:"강화학습으로 냉난방·환기 설비를 제어해 에너지, 열쾌적, 실내공기질을 함께 최적화합니다.",occ:"CO₂, 차압, 센서, 영상, 비전-언어 모델로 재실 인원과 행동을 추정합니다.",iaq:"CO₂와 PM2.5 환기 제어, 수면 쾌적성 등 실내 환경 인식을 다룹니다.",care:"비접촉 센서로 1인 가구의 재실, 수면, 이상 행태, 낙상을 감지합니다.",etc:"에너지 사용 분석, 비침습 부하 모니터링, 그린리모델링, 옥상온실 제어를 다룹니다."};
+$("scope").innerHTML=FIELDS.slice(0,4).map(function(f){var k=f[0];
+ var L=P.filter(function(p){return p.k===k&&!p.no&&(p.t==="j")}).slice(0,3);
+ return'<div><h3>'+esc(TOPICS[k])+'</h3><p>'+esc(SHORT[k])+'</p><ul>'+L.map(function(p){return'<li><a href="'+esc(p.u)+'" target="_blank" rel="noopener">'+esc(p.ti)+'</a></li>'}).join("")+'</ul></div>'}).join("");
+function pj(p){return'<li><a href="#projects"><b style="font-weight:600">'+esc(p.ti)+'</b><span class="mono">'+esc(p.period||"")+'</span></a></li>'}
+$("home-proj").innerHTML=(window.PROJECTS||[]).slice(0,6).map(pj).join("")||'<li class="empty">준비 중</li>';
+var ptab="all";
+function drawProj(){
+ var all=window.PROJECTS||[];var kinds=["all"].concat(all.map(function(p){return p.kind}).filter(function(v,i,a){return v&&a.indexOf(v)===i}));
+ $("projtabs").innerHTML=kinds.map(function(k){return'<button data-k="'+k+'" class="'+(k===ptab?"on":"")+'">'+(k==="all"?"전체":esc(k))+'</button>'}).join("");
+ var L=all.filter(function(p){return ptab==="all"||p.kind===ptab});
+ $("projlist").innerHTML=L.map(function(p){
+  return'<div class="proj"><div class="mono">'+esc(p.kind||"")+'</div><h3>'+esc(p.ti)+'</h3><div class="meta">'+esc([p.period,p.org,p.site].filter(Boolean).join(" · "))+'</div>'+
+  (p.sum?'<p>'+esc(p.sum)+'</p>':'')+
+  (p.results&&p.results.length?'<ul>'+p.results.map(function(r){return'<li>'+esc(r)+'</li>'}).join("")+'</ul>':'')+
+  (p.img?'<div class="pi"><img src="'+esc(p.img)+'" alt=""></div>':'')+
+  (p.link?'<p><a href="'+esc(p.link)+'" target="_blank" rel="noopener">관련 링크 ↗</a></p>':'')+'</div>'}).join("")||'<div class="empty">등록된 과제가 없습니다.</div>'}
+$("projtabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;ptab=b.dataset.k;drawProj()});
+drawProj();
+function ncat(n){var t=n[2];return/표창|수상|상\b/.test(t)?"수상":/심포지엄|학회|학술/.test(t)?"학술대회":/워크숍|인터뷰/.test(t)?"활동":"기사"}
+$("track").innerHTML=(window.NEWS||[]).map(function(n){return'<a class="ncard" href="'+esc(n[3])+'" target="_blank" rel="noopener"><div class="nimg">'+(n[5]?'<img src="'+esc(n[5])+'" alt="">':esc(n[1]))+'</div><div class="ncat">'+ncat(n)+(n[0]?' · '+esc(n[0]):'')+'</div><div class="nti">'+esc(n[2])+'</div></a>'}).join("");
+$("prev").onclick=function(){$("track").scrollBy({left:-320,behavior:"smooth"})};
+$("next").onclick=function(){$("track").scrollBy({left:320,behavior:"smooth"})};
+function nrow(n){return'<a class="row" href="'+esc(n[3])+'" target="_blank" rel="noopener"><span class="mono">'+esc(n[0]||"")+'<br>'+esc(n[1])+'</span><span><span class="t">'+esc(n[2])+'</span><p>'+esc(n[4])+'</p></span></a>'}
+
+
+/* professor */
+if(window.PROF&&PROF.contact)$("foot-contact").textContent=PROF.contact;
+$("pstats").textContent="논문 "+(cnt(["j"])+cnt(["d"]))+"편(국외 "+cnt(["j"])+" · 국내 "+cnt(["d"])+") · 학술회의 "+cnt(["ci","cd"])+"건 · 특허 "+cnt(["pt"])+"건";
+if(window.PROF&&PROF.photo)$("photo").innerHTML='<img src="'+esc(PROF.photo)+'" alt="문현준 교수">';
+function cvrows(id,L){$(id).innerHTML=(L||[]).map(function(r){return'<div class="row"><span class="mono">'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></div>'}).join("")}
+if(window.PROF){cvrows("p-edu",PROF.edu.concat(PROF.cert));cvrows("p-exp",PROF.exp);cvrows("p-key",PROF.keynote);cvrows("p-awards",PROF.awards);cvrows("p-books",PROF.books);
+ $("p-cred").textContent=PROF.cred;$("p-title").textContent=PROF.title;
+ $("p-contact").innerHTML='<a href="mailto:'+esc(PROF.email)+'">'+esc(PROF.email)+'</a> · '+esc(PROF.tel);
+ $("p-areas").innerHTML=PROF.areas.map(esc).join("<br>")}
+
+/* members */
+function mine(m){return P.filter(function(p){if(p.t==="aw"||p.t==="pt"&&false)return false;return m.alias.some(function(a){return p.au.indexOf(a)>=0})})}
+function mcard(m,idx){
+ var L=mine(m),yrs=L.map(function(p){return p.y}),tc={};
+ L.forEach(function(p){tc[p.k]=(tc[p.k]||0)+1});
+ var tops=Object.keys(tc).sort(function(a,b){return tc[b]-tc[a]}).slice(0,2).map(function(k){return TOPICS[k]});
+ var h='<div class="mem"><h3>'+esc(m.n)+(m.en?' <span class="mono">'+esc(m.en)+'</span>':'')+'</h3>';
+ if(m.role)h+='<div class="meta">'+esc(m.role)+'</div>';
+ if(m.hist)h+='<p style="margin:6px 0;font-size:13.5px">'+esc(m.hist)+'</p>';
+ if(L.length){h+='<div class="meta">'+L.length+'편 · '+Math.min.apply(0,yrs)+(Math.max.apply(0,yrs)>Math.min.apply(0,yrs)?'–'+Math.max.apply(0,yrs):'')+'<br>'+esc(tops.join(" · "))+'</div><button data-m="'+idx+'">실적 보기</button><ol id="ml'+idx+'" hidden></ol>'}
+ else h+='<div class="meta">등록된 실적 없음</div>';
+ return h+'</div>'}
+$("members").innerHTML=(window.MEMBERS||[]).map(mcard).join("");
+$("members").addEventListener("click",function(e){var b=e.target.closest("button[data-m]");if(!b)return;
+ var i=b.dataset.m,ol=$("ml"+i);if(!ol.innerHTML){ol.innerHTML=mine(MEMBERS[i]).map(function(p){return'<li>'+(p.u?'<a href="'+esc(p.u)+'" target="_blank" rel="noopener">'+esc(p.ti)+'</a>':esc(p.ti))+' <span class="mono">'+ds(p)+'</span></li>'}).join("")}
+ ol.hidden=!ol.hidden;b.textContent=ol.hidden?"실적 보기":"접기"});
+$("alumni").innerHTML=(window.ALUMNI&&ALUMNI.length)?'<div class="people">'+ALUMNI.map(function(m){return'<div class="mem"><h3>'+esc(m.n)+'</h3><div class="meta">'+esc(m.role||"")+'</div><p style="margin:6px 0;font-size:14px">'+esc(m.hist||"")+'</p></div>'}).join("")+'</div>':'<div class="empty">졸업생 명단을 받으면 이곳에 추가합니다.</div>';
+
+/* publications */
+var st={t:"all",k:"all",q:""};
+$("ptype").innerHTML=['<button data-t="all" class="on">전체</button>'].concat(Object.keys(TYPES).map(function(k){return'<button data-t="'+k+'">'+TYPES[k]+' '+cnt([k])+'</button>'})).join("");
+$("ptopic").innerHTML='<option value="all">전체 주제</option>'+Object.keys(TOPICS).map(function(k){return'<option value="'+k+'">'+TOPICS[k]+'</option>'}).join("");
+function drawP(){
+ var q=st.q.toLowerCase();
+ var L=P.filter(function(p){return(st.t==="all"||p.t===st.t)&&(st.k==="all"||p.k===st.k)&&(!q||(p.ti+p.au+p.ve).toLowerCase().indexOf(q)>=0)});
+ $("pcount").textContent=L.length+"건 · 최신순 · 링크는 제목으로 Scholar를 검색합니다";
+ var out="",y=null;
+ L.forEach(function(p){
+  if(p.y!==y){y=p.y;var n=L.filter(function(x){return x.y===y}).length;out+='<div class="yr">'+y+' <span class="mono" style="font-weight:400">'+n+'건</span></div>'}
+  out+='<div class="pub"><span class="mono">'+(p.m?(p.m<10?"0":"")+p.m:"")+'</span><span><span class="ti">'+esc(p.ti)+'</span>'+(p.u?'<a class="lk" href="'+esc(p.u)+'" target="_blank" rel="noopener">'+p.ul+' ↗</a>':'')+(p.au?'<div class="au">'+hl(p.au)+'</div>':'')+'<div class="ve">'+(TYPES[p.t]?esc(TYPES[p.t])+" · ":"")+esc(p.ve)+'</div>'+(p.no?'<div class="nt">※ '+esc(p.no)+'</div>':'')+'</span></div>'});
+ $("plist").innerHTML=out||'<div class="empty">조건에 맞는 실적이 없습니다.</div>'}
+$("ptype").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;st.t=b.dataset.t;Array.prototype.forEach.call($("ptype").children,function(c){c.classList.toggle("on",c===b)});drawP()});
+$("ptopic").addEventListener("change",function(){st.k=this.value;drawP()});
+$("pq").addEventListener("input",function(){st.q=this.value;drawP()});
+drawP();
+
+/* news */
+$("nmeta").textContent="연구실·교수님 관련 기사 · 월 1회 갱신 · 마지막 갱신 "+(window.NEWS_UPDATED||"");
+$("nlist").innerHTML=(window.NEWS||[]).map(nrow).join("");
+route();
+})();
+</script>
+</body>
+</html>
