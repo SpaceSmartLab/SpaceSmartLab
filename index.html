@@ -86,6 +86,18 @@ h2{font-size:26px;font-weight:700;margin:0 0 22px;line-height:1.3}
 .pub .au b{color:var(--ink);font-weight:600}
 .pub a.lk{font-size:13px;color:var(--muted);margin-left:8px;white-space:nowrap}
 .pub .nt{font-size:13px;color:var(--muted)}
+.feat{display:flex;gap:40px;flex-wrap:wrap;margin:0 0 8px}
+.feat>div{flex:1 1 380px;min-width:0;border-top:2px solid var(--ink);padding-top:16px}
+.feat h3{margin:2px 0 6px;font-size:20px;font-weight:700;line-height:1.4}.feat h3 a{text-decoration:none}
+.feat p{margin:0 0 14px;font-size:14.5px;color:var(--muted);line-height:1.65}
+.fnum{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:14px}.fnum b{display:block;font-size:28px;line-height:1.2}.fnum span{font-size:13px;color:var(--muted)}
+.dnum{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px}.dnum>div{flex:1 1 0;min-width:120px;border-top:2px solid var(--ink);padding-top:10px}.dnum b{display:block;font-size:32px;line-height:1.2}.dnum span{font-size:13.5px;color:var(--muted)}
+.dsec{margin:52px 0 14px;font-size:22px;font-weight:700}
+.dmeta{display:flex;gap:16px}.dmeta>span:first-child{width:90px;color:var(--muted);font-size:14.5px;flex:none}
+.dres{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid var(--line);flex-wrap:wrap}.dres:last-of-type{border-bottom:1px solid var(--line)}
+.dres b{font-weight:600;min-width:170px}.dres span{color:var(--muted);flex:1 1 150px}.dres em{font-style:normal;font-size:19px;font-weight:700}
+.dflow{display:flex;gap:18px;flex-wrap:wrap}.dflow>div{flex:1 1 130px;border-top:2px solid var(--ink);padding-top:10px;font-weight:600}.dflow small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.dfeat{display:flex;gap:26px;flex-wrap:wrap}.dfeat>div{flex:1 1 210px;border-top:1px solid var(--line);padding-top:12px}.dfeat b{display:block;font-weight:600;margin-bottom:4px}.dfeat span{font-size:14.5px;color:var(--muted)}
 .proj{padding:26px 0;border-top:1px solid var(--line)}
 .proj:last-child{border-bottom:1px solid var(--line)}
 .proj h3{font-size:19px;font-weight:700;margin:2px 0 4px}
@@ -104,7 +116,7 @@ h2{font-size:26px;font-weight:700;margin:0 0 22px;line-height:1.3}
 .prof{display:grid;grid-template-columns:230px 1fr;gap:40px;align-items:start;margin-top:24px}
 .photo{width:230px;aspect-ratio:3/4;background:#ECEAE4;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;overflow:hidden}
 @media(prefers-color-scheme:dark){.photo{background:#1E2022}}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 dl{display:grid;grid-template-columns:90px 1fr;gap:8px 16px;margin:16px 0}dt{color:var(--muted);font-size:14.5px}dd{margin:0}
 footer{background:var(--dark);color:var(--onDarkMuted);margin-top:110px;padding:44px 0 50px;font-size:14px;line-height:1.8}
 footer b{color:var(--onDark);font-weight:600}
@@ -117,7 +129,7 @@ footer b{color:var(--onDark);font-weight:600}
 <section class="view" id="v-home">
  <div class="hero"><div class="w">
   <h1>건물이 스스로 운전하고, 그 안의 사람은 쾌적하고 안전하게.</h1>
-  <p>Space Smart Lab은 단국대학교 건축공학과 문현준 교수 연구실입니다. AI 자율운전, 재실 인지, 실내환경, 1인 가구 안전을 연구합니다.</p>
+  <p>Space Smart Lab은 단국대학교 건축공학과 문현준 교수님 연구실입니다. AI 자율운전, 재실 인지, 실내환경, 1인 가구 안전을 연구합니다.</p>
  </div></div>
  <div class="w">
   <div class="sec"><p class="lab">About us</p><p class="vision">건물 에너지를 줄이는 일과 <em>사람이 머무는 공간의 질</em>을 지키는 일을 따로 두지 않고, AI가 함께 판단하도록 만듭니다. 실험실에서 만든 알고리즘을 <em>실제 건물에서 실증</em>하는 데까지 이어갑니다.</p></div>
@@ -127,9 +139,12 @@ footer b{color:var(--onDark);font-weight:600}
  </div>
 </section>
 
+<section class="view" id="v-project"><div class="w" id="pdetail"></div></section>
+
 <section class="view" id="v-projects"><div class="w">
  <h1 class="pg">과제</h1>
  <p class="mono" style="margin:0 0 22px">Space Smart Lab이 수행해온 연구과제 목록입니다.</p>
+ <div id="projfeat"></div>
  <div id="projlist"></div>
  <div class="pager" id="projtabs"></div>
 </div></section>
@@ -222,9 +237,12 @@ function cnt(t){return P.filter(function(p){return t.indexOf(p.t)>=0}).length}
 /* nav */
 var VIEWS=[["home","Home"],["professor","Professor"],["members","Members"],["projects","Projects"],["publications","Publications"],["news","News"]];
 $("nav").innerHTML=VIEWS.map(function(v){return'<a href="#'+v[0]+'" data-v="'+v[0]+'">'+v[1]+'</a>'}).join("");
-function route(){var h=(location.hash||"#home").slice(1);if(!VIEWS.some(function(v){return v[0]===h}))h="home";
- VIEWS.forEach(function(v){$("v-"+v[0]).classList.toggle("on",v[0]===h)});
- Array.prototype.forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.dataset.v===h)});
+function route(){var h=(location.hash||"#home").slice(1),pid=null;
+ if(h.indexOf("project/")===0){pid=h.slice(8);h="project";}
+ if(h!=="project"&&!VIEWS.some(function(v){return v[0]===h}))h="home";
+ if(h==="project"){var pp=(window.PROJECTS||[]).filter(function(p){return p.id===pid})[0];if(pp)drawDetail(pp);else{h="projects";location.hash="#projects"}}
+ VIEWS.concat([["project"]]).forEach(function(v){$("v-"+v[0]).classList.toggle("on",v[0]===h)});
+ Array.prototype.forEach.call(document.querySelectorAll("nav a"),function(a){a.classList.toggle("on",a.dataset.v===(h==="project"?"projects":h))});
  window.scrollTo(0,0);}
 window.addEventListener("hashchange",route);
 
@@ -233,9 +251,21 @@ var SHORT={ctrl:"강화학습으로 냉난방·환기 설비를 제어해 에너
 $("scope").innerHTML=FIELDS.slice(0,4).map(function(f){var k=f[0];
  var L=P.filter(function(p){return p.k===k&&!p.no&&(p.t==="j")}).slice(0,3);
  return'<div><h3>'+esc(TOPICS[k])+'</h3><p>'+esc(SHORT[k])+'</p><ul>'+L.map(function(p){return'<li><a href="'+esc(p.u)+'" target="_blank" rel="noopener">'+esc(p.ti)+'</a></li>'}).join("")+'</ul></div>'}).join("");
-function pj(p){return'<li><a href="#projects"><b style="font-weight:600">'+esc(p.ti)+'</b><span class="mono" style="white-space:nowrap">'+esc(p.period||"")+'</span></a></li>'}
+function pj(p){return'<li><a href="#'+(p.id?'project/'+esc(p.id):'projects')+'"><b style="font-weight:600">'+esc(p.ti)+'</b><span class="mono" style="white-space:nowrap">'+esc(p.period||"")+'</span></a></li>'}
 $("home-proj").innerHTML=(window.PROJECTS||[]).slice(0,5).map(pj).join("")||'<li class="empty">준비 중</li>';
 var ppage=1,PER=5;
+function stOf(p){return endYM(p)>=NOWYM?"진행중":"종료"}
+function drawDetail(p){var d=p.detail||{},h='<a href="#projects" style="display:inline-block;margin-top:36px;font-size:14px;color:var(--muted)">← 과제 목록</a>'+
+ '<div class="mono" style="margin-top:14px">'+esc([p.kind,p.role,stOf(p)].filter(Boolean).join(" · "))+'</div><h1 class="pg" style="margin:2px 0 20px;font-size:30px;line-height:1.35">'+esc(p.ti)+'</h1>';
+ function mr(k,v){return v?'<div class="dmeta"><span>'+k+'</span><span>'+v+'</span></div>':""}
+ h+=mr("기간",esc(p.period||""))+mr("사업",esc([p.org,p.agency].filter(Boolean).join(" · ")))+mr("웹사이트",p.link?'<a href="'+esc(p.link)+'" target="_blank" rel="noopener">'+esc(p.link.replace(/^https?:\/\//,"").replace(/\/$/,""))+' ↗</a>':"");
+ if(d.lead||d.desc)h+='<h2 class="dsec">개요</h2><p style="margin:0;max-width:44em">'+esc([d.lead,d.desc].filter(Boolean).join(" "))+'</p>';
+ if(d.nums)h+='<div class="dnum">'+d.nums.map(function(n){return'<div><b>'+esc(n[0])+'</b><span>'+esc(n[1])+'</span></div>'}).join("")+'</div>';
+ if(d.steps)h+='<h2 class="dsec">진행 흐름</h2><div class="dflow">'+d.steps.map(function(t,i){return'<div><small>'+(i+1)+'</small>'+esc(t)+'</div>'}).join("")+'</div>';
+ if(d.feats)h+='<h2 class="dsec">핵심 기능</h2><div class="dfeat">'+d.feats.map(function(f){return'<div><b>'+esc(f[0])+'</b><span>'+esc(f[1])+'</span></div>'}).join("")+'</div>';
+ if(d.results)h+='<h2 class="dsec">실증 결과</h2>'+d.results.map(function(r){return'<div class="dres"><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span><em>'+esc(r[2])+'</em></div>'}).join("");
+ if(d.note)h+='<p style="margin:12px 0 0;font-size:13px;color:var(--muted)">'+esc(d.note)+'</p>';
+ $("pdetail").innerHTML=h}
 function endYM(p){var m=String(p.period||"").match(/(\d{4})\.(\d{2})\s*$/);return m?(+m[1])*12+(+m[2]):1e9}
 var NOW=new Date(),NOWYM=NOW.getFullYear()*12+NOW.getMonth()+1;
 function drawProj(){
@@ -245,19 +275,21 @@ function drawProj(){
   var st=endYM(p)>=NOWYM?"진행중":"종료";
   var meta=[p.period,p.org,p.agency,p.site].filter(Boolean).join(" · ");
   var who=p.role==="참여"&&p.host?"총괄 기관: "+p.host:"";
-  return'<div class="proj"><div class="mono">'+esc([p.kind,p.role,st].filter(Boolean).join(" · "))+'</div><h3>'+esc(p.ti)+'</h3><div class="meta">'+esc(meta)+'</div>'+(who?'<div class="meta">'+esc(who)+'</div>':'')+
+  return'<div class="proj"><div class="mono">'+esc([p.kind,p.role,st].filter(Boolean).join(" · "))+'</div><h3>'+(p.id?'<a href="#project/'+esc(p.id)+'" style="text-decoration:none">'+esc(p.ti)+'</a>':esc(p.ti))+'</h3><div class="meta">'+esc(meta)+'</div>'+(who?'<div class="meta">'+esc(who)+'</div>':'')+
   (p.sum?'<p>'+esc(p.sum)+'</p>':'')+
   (p.results&&p.results.length?'<ul>'+p.results.map(function(r){return'<li>'+esc(r)+'</li>'}).join("")+'</ul>':'')+
   (p.img?'<div class="pi"><img src="'+esc(p.img)+'" alt=""></div>':'')+
-  (p.link?'<p><a href="'+esc(p.link)+'" target="_blank" rel="noopener">'+esc(p.link.replace(/^https?:\/\//,"").replace(/\/$/,""))+' ↗</a></p>':'')+'</div>'}).join("")||'<div class="empty">등록된 과제가 없습니다.</div>';
+  (p.id?'<p><a href="#project/'+esc(p.id)+'">상세 보기 →</a></p>':'')+(p.link?'<p><a href="'+esc(p.link)+'" target="_blank" rel="noopener">'+esc(p.link.replace(/^https?:\/\//,"").replace(/\/$/,""))+' ↗</a></p>':'')+'</div>'}).join("")||'<div class="empty">등록된 과제가 없습니다.</div>';
  var h='';if(n>1){h+='<button data-p="'+(ppage-1)+'"'+(ppage===1?' disabled':'')+' aria-label="이전">‹</button>';
   for(var i=1;i<=n;i++)h+='<button data-p="'+i+'" class="'+(i===ppage?"on":"")+'">'+i+'</button>';
   h+='<button data-p="'+(ppage+1)+'"'+(ppage===n?' disabled':'')+' aria-label="다음">›</button>'}
- $("projtabs").innerHTML=h}
+ $("projtabs").innerHTML=h;
+ var F=all.filter(function(p){return p.id&&p.detail});
+ $("projfeat").innerHTML=(ppage===1&&F.length)?'<h2 class="dsec" style="margin-top:8px">대표 과제</h2><div class="feat">'+F.map(function(p){var d=p.detail;return'<div><div class="mono">'+esc([p.period,p.agency].filter(Boolean).join(" · "))+'</div><h3><a href="#project/'+esc(p.id)+'">'+esc(p.ti)+'</a></h3><p>'+esc(d.lead||"")+'</p>'+(d.nums?'<div class="fnum">'+d.nums.slice(0,3).map(function(n){return'<div><b>'+esc(n[0])+'</b><span>'+esc(n[1])+'</span></div>'}).join("")+'</div>':'')+'<a href="#project/'+esc(p.id)+'" style="font-size:14px">상세 보기 →</a></div>'}).join("")+'</div><h2 class="dsec">전체 과제</h2>':""}
 $("projtabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;ppage=+b.dataset.p;drawProj();window.scrollTo(0,0)});
 drawProj();
 function ncat(n){var t=n[2];return/표창|수상|상\b/.test(t)?"수상":/심포지엄|학회|학술/.test(t)?"학술대회":/워크숍|인터뷰/.test(t)?"활동":"기사"}
-$("track").innerHTML=(window.NEWS||[]).map(function(n){return'<a class="ncard" href="'+esc(n[3])+'" target="_blank" rel="noopener"><div class="nimg">'+(n[5]?'<img src="'+esc(n[5])+'" alt="">':esc(n[1]))+'</div><div class="ncat">'+ncat(n)+(n[0]?' · '+esc(n[0]):'')+'</div><div class="nti">'+esc(n[2])+'</div></a>'}).join("");
+$("track").innerHTML=(window.NEWS||[]).map(function(n){return'<a class="ncard" href="'+esc(n[3])+'" target="_blank" rel="noopener"><div class="nimg">'+(n[5]?'<img src="'+esc(n[5])+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()">'+esc(n[1]):esc(n[1]))+'</div><div class="ncat">'+ncat(n)+(n[0]?' · '+esc(n[0]):'')+'</div><div class="nti">'+esc(n[2])+'</div></a>'}).join("");
 $("prev").onclick=function(){$("track").scrollBy({left:-320,behavior:"smooth"})};
 $("next").onclick=function(){$("track").scrollBy({left:320,behavior:"smooth"})};
 function nrow(n){return'<a class="row" href="'+esc(n[3])+'" target="_blank" rel="noopener"><span class="mono">'+esc(n[0]||"")+'<br>'+esc(n[1])+'</span><span><span class="t">'+esc(n[2])+'</span><p>'+esc(n[4])+'</p></span></a>'}

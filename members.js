@@ -24,7 +24,7 @@ window.MEMBERS=[
   "alias": [
    "이준오"
   ],
-  "role": "",
+  "role": "석사과정",
   "hist": "",
   "photo": "",
   "cv": "",
@@ -36,7 +36,7 @@ window.MEMBERS=[
   "alias": [
    "조수현"
   ],
-  "role": "",
+  "role": "석사과정",
   "hist": "",
   "photo": "",
   "cv": "",
@@ -48,7 +48,7 @@ window.MEMBERS=[
   "alias": [
    "신대웅"
   ],
-  "role": "",
+  "role": "박사과정",
   "hist": "",
   "photo": "",
   "cv": "",
@@ -60,7 +60,7 @@ window.MEMBERS=[
   "alias": [
    "김랑"
   ],
-  "role": "",
+  "role": "박사과정(파트)",
   "hist": "",
   "photo": "",
   "cv": "",

@@ -1,6 +1,6 @@
 /* 교수 정보 (CV 2026.12 기준). photo: 이미지 파일명(예: "moon.jpg"), cv: CV PDF 파일명, linkedin: 프로필 주소. 비워 두면 표시되지 않음. books의 세 번째 값은 링크 */
 window.PROF={
- "photo": "",
+ "photo": "moon.jpg",
  "contact": "031-8005-3733 · hmoon@dankook.ac.kr",
  "tel": "031-8005-3733",
  "email": "hmoon@dankook.ac.kr",
