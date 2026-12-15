@@ -174,11 +174,12 @@ window.PROF={
  "books": [
   [
    "2026",
-   "Moon, H.J., et al. Guidelines for AI-Based Autonomous Building Operation: Model Development and Field Demonstration. BIG MV Center"
+   "문현준·김선호. AI기반 건물 자율운전 모델 개발 및 실증 가이드라인. BIG MV센터",
+   "https://ibeems.kr/guideline/"
   ],
   [
    "2020",
-   "Moon, H.J. Building Energy Data Analysis. BIG MV Center"
+   "문현준. 건물 에너지 데이터 분석. BIG MV센터"
   ],
   [
    "2020",
@@ -187,19 +188,19 @@ window.PROF={
   ],
   [
    "2017",
-   "Moon, H.J., et al. Gaussian Process Regression Analysis. BIG MV Center"
+   "문현준 외. 가우시안 프로세스 회귀분석. BIG MV센터"
   ],
   [
    "2016",
-   "Moon, H.J., et al. Concepts and Environmental Planning of Intelligent Buildings. BIG MV Center"
+   "문현준 외. 인텔리전트 빌딩의 개념과 환경계획. BIG MV센터"
   ],
   [
    "2014",
-   "Moon, H.J., et al. (Trans.) BIM Handbook: A Guide to Building Information Modeling for Owners, Designers, Engineers and Contractors. Spacetime (Korean translation)"
+   "문현준 외 옮김. BIM 핸드북: 건축주, 건축가, 엔지니어 그리고 건설인을 위한 BIM 가이드. 시공문화사"
   ],
   [
    "2010",
-   "Moon, H.J., et al. Measurement Methods (Ch. 1-4). In: Building Services. Kimoondang"
+   "문현준 외. 측정 방법(1~4장). 건축설비. 기문당"
   ],
   [
    "2009",

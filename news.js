@@ -41,13 +41,5 @@ window.NEWS=[
   "https://www.kharn.kr/news/article.html?no=26821",
   "2021년 5월~2026년 4월 60개월, 총사업비 271억 8,400만원, 단국대 주관 산·학·연 25개 기관이 참여하는 iBEEMS 연구단을 소개합니다.",
   "https://www.kharn.kr/data/photos/20250102/art_17362318494175_99cffc.png"
- ],
- [
-  "",
-  "kharn.kr",
-  "[인터뷰] 최호영 4-2세부총괄(HDC랩스 매니저)",
-  "https://www.kharn.kr/news/article.html?no=26799",
-  "iBEEMS 수요기업으로 참여한 HDC랩스의 인터뷰입니다.",
-  "https://www.kharn.kr/data/photos/20250102/art_1736230180074_7945c2.png"
  ]
 ];
