@@ -62,7 +62,7 @@ window.MEMBERS=[
   ],
   "role": "박사수료",
   "hist": "",
-  "photo": "",
+  "photo": "members/shin_dw.png",
   "cv": "",
   "linkedin": ""
  },
@@ -184,7 +184,7 @@ window.MEMBERS=[
   ],
   "role": "석사과정",
   "hist": "",
-  "photo": "",
+  "photo": "members/ghazaleh.jpg",
   "cv": "",
   "linkedin": ""
  },
