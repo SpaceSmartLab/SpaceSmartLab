@@ -3,7 +3,7 @@
    role: 과정·직위 / hist: 간단한 이력 / alias: 논문 저자명과 연결하는 이름들
    career: 경력 목록 [["2021.10–2022.02","기관 · 직위"], ...] 최신순으로 입력 (상세 화면의 경력 칸에 표시)
    works: 값이 있으면 논문 자동 연결 대신 이 목록을 실적으로 표시 ["유형","YYYY.MM","제목","저자","학술지·학회·특허번호",""] (유형: j 국외학술지, d 국내학술지, ci 국제학회, cd 국내학회, pt 특허)
-   졸업생은 아래 ALUMNI 배열에 같은 형식으로 추가 */
+   졸업생은 아래 ALUMNI 배열에 학위(degree), 졸업연도(year), 이름(n)을 추가 */
 window.MEMBERS=[
  {
   "n": "김준섭",
@@ -13,12 +13,22 @@ window.MEMBERS=[
    "Jun-Sub Kim",
    "Junsub Kim"
   ],
-  "role": "박사과정",
+  "role": "박사수료",
   "hist": "",
   "topic": "",
   "photo": "members/kim_js.jpg",
   "cv": "",
-  "linkedin": "https://www.linkedin.com/in/jun-sub-kim-666892274/"
+  "linkedin": "https://www.linkedin.com/in/jun-sub-kim-666892274/",
+  "career": [
+   [
+    "2026.09–현재",
+    "단국대학교 건축공학과 박사과정"
+   ],
+   [
+    "2026.01–현재",
+    "스페이스마인드 CTO"
+   ]
+  ]
  },
  {
   "n": "이준오",
@@ -26,7 +36,7 @@ window.MEMBERS=[
   "alias": [
    "이준오"
   ],
-  "role": "석사과정",
+  "role": "석사수료",
   "hist": "",
   "photo": "members/lee.jpg",
   "cv": "",
@@ -50,7 +60,7 @@ window.MEMBERS=[
   "alias": [
    "신대웅"
   ],
-  "role": "박사과정",
+  "role": "박사수료",
   "hist": "",
   "photo": "",
   "cv": "",
@@ -208,7 +218,7 @@ window.MEMBERS=[
   "alias": [
    "손오성"
   ],
-  "role": "파트타임 (SH공사 부장)",
+  "role": "박사수료 · 파트타임 (SH공사 부장)",
   "hist": "",
   "photo": "",
   "cv": "",
@@ -227,4 +237,23 @@ window.MEMBERS=[
   "linkedin": ""
  }
 ];
-window.ALUMNI=[];
+window.ALUMNI=[
+ {"degree":"석사","year":"2010","n":"박진우"},
+ {"degree":"박사","year":"2016","n":"유승호"},
+ {"degree":"석사","year":"2011","n":"최민석"},
+ {"degree":"석사","year":"2013","n":"김병국"},
+ {"degree":"석사","year":"2013","n":"양수현"},
+ {"degree":"석사","year":"2013","n":"김경민"},
+ {"degree":"석사","year":"2010","n":"이준서"},
+ {"degree":"박사","year":"2018","n":"윤영란"},
+ {"degree":"석사","year":"2012","n":"김사겸"},
+ {"degree":"박사","year":"2023","n":"김선호"},
+ {"degree":"석사","year":"2016","n":"김정원"},
+ {"degree":"석사","year":"2019","n":"정대희"},
+ {"degree":"석사","year":"2021","n":"김원식"},
+ {"degree":"석사","year":"2021","n":"이예린"},
+ {"degree":"석사","year":"2021","n":"이명훈"},
+ {"degree":"석사","year":"2020","n":"상우헌"},
+ {"degree":"석사","year":"2022","n":"노주연"},
+ {"degree":"석사","year":"2022","n":"조천의"}
+];

@@ -360,7 +360,7 @@ function drawMember(i){var m=MEMBERS[i],L=mine(m),tc={},h;
  h+='<h2>연구 실적'+(L.length?'<small>'+esc(sm)+'</small>':'')+'</h2>';
  h+=L.length?L.map(function(p){return'<div class="wrow"><span class="mono">'+ds(p)+'</span><div><div class="t">'+(p.u?'<a href="'+esc(p.u)+'" target="_blank" rel="noopener">'+esc(p.ti)+'</a>':esc(p.ti))+'</div><div class="s">'+esc((p.au?p.au:"")+(p.au&&p.ve?" · ":"")+(p.ve||""))+'</div></div><span class="tg">'+esc(MTAG[p.t]||"")+'</span></div>'}).join(""):'<p class="empty">등록된 실적이 없습니다.</p>';
  $("mdetail").innerHTML=h+'</div></div>'}
-$("alumni").innerHTML=(window.ALUMNI&&ALUMNI.length)?'<div class="people">'+ALUMNI.map(function(m){var ml=[];if(m.cv)ml.push('<a href="'+esc(m.cv)+'" target="_blank" rel="noopener">CV</a>');if(m.linkedin)ml.push('<a href="'+esc(m.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>');return'<div class="mem"><div class="mph">'+esc(m.n.charAt(0))+(m.photo?'<img src="'+esc(m.photo)+'" alt="" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/members./,String())}else this.remove()">':'')+'</div><h3>'+esc(m.n)+'</h3><div class="meta">'+esc(m.role||"")+'</div>'+(m.hist?'<p style="margin:4px 0;font-size:14px">'+esc(m.hist)+'</p>':'')+(ml.length?'<div class="mlinks">'+ml.join("")+'</div>':'')+'</div>'}).join("")+'</div>':'<div class="empty">졸업생 명단을 받으면 이곳에 추가합니다.</div>';
+$("alumni").innerHTML=(window.ALUMNI||[]).slice().sort(function(a,b){return b.year-a.year}).map(function(m){return '<div class="row"><span class="mono">'+esc(m.year)+' · '+esc(m.degree)+'</span><strong>'+esc(m.n)+'</strong></div>'}).join("");
 
 /* publications */
 var st={t:"all",k:"all",q:""};

@@ -1,6 +1,15 @@
-/* 월 1회 갱신. 항목 형식: [날짜 YYYY.MM, 매체, 제목, 링크, 요약] */
-window.NEWS_UPDATED="2026.12.10";
+/* 월 1회 갱신. 항목 형식: [날짜 YYYY.MM, 매체, 제목, 링크, 요약, 이미지주소(선택), 분류(선택: 기고·보도·도서 등)] */
+window.NEWS_UPDATED="2026.12.15";
 window.NEWS=[
+ [
+  "2026.12",
+  "SK ecoplant Newsroom",
+  "AI 데이터센터는 왜 발전소를 함께 짓기 시작했나",
+  "https://news.skecoplant.com/board/19303",
+  "SK에코플랜트 뉴스룸에 실린 기고문입니다. AI 데이터센터의 전력 확보 문제와 발전시설 연계를 다룹니다.",
+  "https://news.skecoplant.com/wp-content/uploads/2026/12/bd62580ae49b4f56b2a7b351ee9c832a.png",
+  "기고"
+ ],
  [
   "2026.06",
   "kharn.kr",
