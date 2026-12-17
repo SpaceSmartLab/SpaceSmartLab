@@ -164,3 +164,6 @@ A("ci","2025.09","Non-Invasive Machine Learning Models for Fall Detection in Bat
 A("ci","2025.10","A Field Study on Indoor thermal environmental Conditions in low-income Single-Person Households in korea","","ASCC","");
 A("ci","2026.05","Building Genome Analysis for Integrated Indoor Environmental Quality and Energy Performance in a Commercial Building","","IAQVEC 2026","");
 A("ci","2026.06","Advanced Control of Bidirectional Air Exchange for Energy Efficiency and Indoor Environment in a Building-Integrated Rooftop Greenhouse Using Deep Reinforcement Learning","","INDOOR AIR 2026","");
+A("cd","2026.12","시공간 그래프 신경망 기반 실내온도 가상센서의 활용 가능성 평가","김준섭, 이준오, 조수현, 문현준","2026 한국생활환경학회 추계학술대회","");
+A("cd","2026.12","실시간 HVAC 제어를 위한 정적 CCTV 영상 내 YOLO 기반 재실자 오탐 개선 방안","신대웅, 문현준","2026 한국생활환경학회 추계학술대회","");
+A("ci","2026.06","Comparison of Occupancy Sequence Analysis Methods for Non-Invasive ADL Anomaly Detection in Older Adults Living Alone","","HES 50","");

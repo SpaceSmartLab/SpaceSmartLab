@@ -127,5 +127,6 @@ A("d","2024.02","민감도 분석과 다기준 의사결정 기법을 활용한 
 A("d","2025.12","급기 팬 차압 데이터 수집 및 분석을 통한 공조기 필터 수명 예측","최현호, 백왕현, 문현준","한국생활환경학회지","게재일 시트 공란 · 32권 6호 기준 표기, 확인 필요");
 A("d","2026.08","독거 노인 세대 대상 실내 환경 센서 기반 수면·재실 패턴 통합 일상생활 이상 탐지 방법","김준섭, 이준오, 조수현, 문현준","한국생활환경학회지");
 A("d","2026.08","심층강화학습 기반의 건물 자율운전 모델 개발 및 대형 판매시설 대상 냉방기 실증","이준오, 김준섭, 박성우, 문현준","한국생활환경학회지");
-A("j","2026.00","Condition-dependent performance of a down-blowing air curtain-assisted kitchen range hood","Moon, H.J., et al.","Developments in the Built Environment","CV 기준 · 저자 전체·게재월 확인 필요");
+A("j","2026.12","Condition-dependent performance of a down-blowing air curtain-assisted kitchen range hood","Seongjun Park, Ye Seul Eom, Donghyun Rim, Myoungsouk Yeo, Hyeun Jun Moon, Jaewook Lee, Kwangbok Jeoung","Developments in the Built Environment","28, 101129");
 A("j","2011.00","Building energy and IAQ evaluations using hygrothermal simulation in residential buildings","Seung Ho Ryu, Hyeun Jun Moon","Indoor and Built Environment","CV 기준 · 게재월 확인 필요");
+A("j","2026.12","Development and validation of a Solitary Death Vulnerability Screening Tool for Older Adults","Chung-Min Cho, Hyeun-Jun Moon, Ji-Hyun Cho, In-Soo Kim, So-Young Jeong, Bo-Ra Lim and Jee-Hye Yoo","Death Studies","온라인 게재");

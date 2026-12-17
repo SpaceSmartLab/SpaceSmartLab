@@ -56,6 +56,7 @@ window.MEMBERS=[
  },
  {
   "n": "신대웅",
+  "career": [["", "단국대학교 건축공학과 박사과정"], ["", "(주)태인엠이씨 과장"], ["", "(주)우원엠앤이 팀장"]],
   "en": "Dae-Woong Shin",
   "alias": [
    "신대웅"
@@ -176,6 +177,7 @@ window.MEMBERS=[
  },
  {
   "n": "모하마드푸르 가잘레",
+  "career": [["2026.09–현재", "단국대학교 건축공학과 석사과정"], ["2025–현재", "대한민국 정부초청외국인장학생 (GKS-G)"], ["2015–2019.10", "Islamic Azad University, Shiraz Branch (이란) 건축공학 학사"]],
   "en": "Ghazaleh Mohammadpour",
   "alias": [
    "모하마드푸르 가잘레",
